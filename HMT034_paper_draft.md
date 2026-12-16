@@ -13,11 +13,11 @@
 
 | 主張 | 根拠 | 強さ |
 |---|---|---|
-| KRAS 発現により SAH が低下する | 0.39x, *P*=0.0013, **FDR q=0.051**（492中の通過10件） | 強 |
+| KRAS 発現により SAH が低下する | 0.39x, *P*=0.0013, **FDR q=0.051**（492中の通過10件）。leave-one-out でも全パターンで *P*<0.05 | 強 |
 | SAH の低下は MEK 阻害で戻らない | trametinib/DMSO 1.04x, *P*=0.87 | 強 |
 | trametinib は SAM を低下させる（対照 GFP より低い） | 0.42x *P*=0.0046／vs GFP 0.50x *P*=0.016 | 強 |
 | KRAS で上昇し MEK 阻害で低下する代謝物群が存在する | 13/13 が同方向、逆方向 0、二項検定 *P*=2×10⁻⁴ | 中〜強 |
-| S7P は MEK 依存 | trametinib 0.58x, **FDR q=0.092**（492中の通過2件） | 中 |
+| S7P は MEK 依存 | trametinib 0.58x, **FDR q=0.092**（492中の通過2件）。leave-one-out でも全パターンで *P*<0.05 | 中 |
 | 糖ヌクレオチドが PC2（KRAS 軸）に沿ってまとまる | UDP-GlcA 4位, UDP-HexNAc 17位, CMP-NeuNAc 18位/492 | 中 |
 
 ### B. 書けない（データが支えない）
@@ -172,8 +172,16 @@ n.s., not significant. Note that the KRAS versus GFP comparison for sedoheptulos
 Benjamini–Hochberg *q* values for all 492 annotated peaks in both contrasts.
 （＝ `HMT034_492peak_screen.csv`）
 
-**Supplementary Table S2.** Leave-one-replicate-out sensitivity analysis.
-（要作成：006/004/005/001 を順に除外した対比1の再計算）
+**Supplementary Table S2.** Leave-one-replicate-out sensitivity analysis for both contrasts
+(each of the 12 samples removed in turn; 392 peaks). （＝ `HMT034_TableS2_sensitivity.csv`）
+
+Leave-one-out の結果は FDR とほぼ一致した。**どの1検体を除いても *P* < 0.05 を保つのは、
+対比1 で 9/392、対比2 で 2/392。** 対比1 の9件は Tyr-Arg, N-Acetylgalactosamine 4-sulfate,
+**Aspartame**, Carnitine, S-(2-Carboxyethyl)cysteine, Ala-Hyp, Thr-Asp, **Adenine**,
+**S-Adenosylhomocysteine**（FDR q<0.10 の10件のうち 5-Hydroxyindoleacetic acid 以外すべて）。
+対比2 の2件は **Sedoheptulose 7-phosphate** と **XMP**（＝ q<0.10 の2件と完全一致）。
+**独立した2つの頑健性指標（BH-FDR と leave-one-out）が同じ集合を指している**ことは、
+Results で一文述べる価値がある。
 
 **Supplementary Figure S1.** PCA loadings and hierarchical clustering heatmap.
 （＝ `HMT034_PCA_loadings.png` と `HMT034_HCA.png`）

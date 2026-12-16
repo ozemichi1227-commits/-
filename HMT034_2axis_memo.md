@@ -403,3 +403,20 @@ HCA はその発生源の一つが検体 001 であることを示している�
 - xlsx 内の 代謝経路分類シート、HMDB 物性分類シート、Appendix（未読）
   ※ PCA 主成分得点・因子負荷量は §5、表2 の492ピークは §6、HCA ヒートマップは §7 で確認済み
 - Figures/（16図の EPS/EMF）、Graphs/（ピーク別グラフ EPS 492件・EMF 254件以上）は未閲覧
+
+## 9. Leave-one-out 感度分析（2026-12-16 追加）
+
+12検体を1つずつ除いて両対比を再計算した（392ピーク、`HMT034_TableS2_sensitivity.csv`）。
+
+**どの1検体を除いても P<0.05 を保つピーク**
+- 対比1（KRAS vs GFP）：9/392 — Tyr-Arg_divalent, N-Acetylgalactosamine 4-sulfate-1,
+  Aspartame, Carnitine, S-(2-Carboxyethyl)cysteine, Ala-Hyp, Thr-Asp, Adenine,
+  **S-Adenosylhomocysteine**
+- 対比2（tram vs DMSO）：2/392 — **Sedoheptulose 7-phosphate**, XMP
+
+判断：この9件は §6 の FDR q<0.10 の10件から 5-Hydroxyindoleacetic acid を除いたものと一致し、
+対比2 の2件は q<0.10 の2件と完全一致する。**BH-FDR と leave-one-out という独立した2つの基準が
+同じ集合を指している。** SAH と S7P がともにこの集合に入ることは、§7-2(c) の
+「S7P の対比1 側は006依存」という指摘と矛盾しない（S7P は対比2 側で頑健）。
+なお Aspartame がここにも残ることは、§6-2(f)・§7-2(d) の系統誤差が
+単一検体の外れ値ではなく群間の系統差であることを示す。この点は軽視できない。
