@@ -305,8 +305,101 @@ KRAS 群と GFP 群のあいだに細胞由来でない系統差（試薬ロッ�
   N1,N8-Diacetylspermidine の2件のみ（対比2 基準で q<0.25）。追試前提の候補リストとして扱うこと。
 - 全492ピークの数値は `HMT034_492peak_screen.csv` に出力してある。
 
-## 7. 未確認のまま残っているデータ
+## 7. HCA ヒートマップ（xlsx「図2 HeatMap」492ピーク、2026-12-16 確認）
 
-- xlsx 内の HCA/HeatMap 標準化値、代謝経路分類シート、HMDB 物性分類シート、Appendix（未読）
-  ※ PCA 主成分得点・因子負荷量は §5、表2 の492ピークは §6 で確認済み
+xlsx には HCA の行順（Line 1–492）と標準化検出値（μ=0, σ=1）が全ピーク分収録されている。
+報告書 5-4 の記載どおり N.D. は eps(0) で代用してから標準化されている。
+
+### 7-1. 事実
+
+**検体クラスタリング**（492ピークの標準化値、average linkage, 1−Pearson）
+並び：005, 004, 006 ｜ 008, 011, 010, 012, 007, 009, 001, 002, 003
+k=2 の分割は **GFP 3検体 vs 残り9検体**。k=4 で GFP / DMSO+008 / 007+009 / KRAS に分かれる。
+
+検体間 Pearson 相関（抜粋）
+- 群内：KRAS 001-003 間 +0.19〜+0.36、GFP 004-006 間 +0.27〜+0.43、DMSO 010-012 間 +0.39〜+0.59
+- trametinib は 007-009 が +0.43 だが 008 は 007 と −0.06、009 と −0.00 で群内がまとまらない
+- GFP vs DMSO が最も負（006 vs 010 で −0.53、006 vs 011 で −0.49、006 vs 012 で −0.44）
+- KRAS vs DMSO は −0.21〜+0.11 で、KRAS vs GFP（−0.20〜−0.47）より近い
+
+**検体ごとの外れ値数**（z>2 のピーク数）
+001: 10／002: 11／003: 11／004: 18／005: 10／**006: 87**／007: 17／008: 12／009: 7／010: 0／011: 2／012: 10
+
+**HCA 行順の最上位クラスター（Line 1–13）**
+Octanoylcarnitine, N1,N12-Diacetylspermine, Nicotine, Phthalic acid, N-Monoacetylcystine,
+Benzoic acid, Triethanolamine, N6-Formyllysine, β-Hydroxyisovaleric acid-1, Cyclohexylamine,
+Morpholine, Cysteine glutathione disulfide, Hexylamine
+Line 1–20 のうち 11 行で **検体 001 が最大値**を取る。
+
+**注目代謝物の HCA 近傍**
+- Line 96 Sedoheptulose 7-phosphate：近傍は CMP, CDP, NMN, γ-Glu-Glu, S-Methylglutathione, XMP
+- Line 115 UDP-HexNAc：近傍は Phosphocreatine, CMP-NeuNAc, O-Phosphoserine, dTDP-glucose,
+  GlcNAc-6P, CDP-choline, Creatine, N-Acetylaspartic acid
+- Line 323 SAM：近傍は NADP+, O-Succinylhomoserine, Homoserinelactone, MTA, dUMP
+- Line 412 SAH：近傍は Isocitric acid, N-Acetylgalactosamine 4-sulfate, Propionylcarnitine,
+  3-Hydroxyproline, Gly-Gly-Gly, Phenol sulphate
+
+**006 を除いた対比1 の再計算**（n=3 vs 2。参考：004 除外では p<0.05 が 71→38 件、006 除外では 60 件）
+
+| 代謝物 | 全3検体 | 006 除外 |
+|---|---|---|
+| S-Adenosylhomocysteine | 0.39x p=0.0013 | 0.40x p=0.0165 |
+| UDP-HexNAc | 3.79x p=0.0531 | 3.95x p=0.0511 |
+| Sedoheptulose 7-phosphate | 2.44x p=0.0055 | **2.73x p=0.0563** |
+| N1,N8-Diacetylspermidine | 7.98x p=0.0063 | 7.40x p=0.0053 |
+| Adenine | 2.16x p=0.0010 | 2.35x p=0.0076 |
+| Carnitine | 0.28x p=0.0004 | 0.29x p=0.0180 |
+| Aspartame | 0.43x p=0.0003 | 0.43x p=0.0205 |
+| CMP-NeuNAc | 1.62x p=0.0370 | 1.71x p=0.0320 |
+
+### 7-2. 判断
+
+**(a) HCA は §6 のクラスター構造を独立に再現している。**
+HMT が実施した行クラスタリングで、§6 で「MEK 依存候補」として挙げた 13 ピークのうち
+S7P・CMP・CDP・NMN・γ-Glu-Glu・XMP が Line 90–100 に隣接して並ぶ。
+一方 UDP-HexNAc は Line 115 で CMP-NeuNAc・dTDP-glucose・GlcNAc-6P と並び、糖ヌクレオチドの塊を作る。
+SAH は Line 412 と遠く離れ、KRAS で下がる別グループに入る。
+**検定とは独立な手法（相関に基づく階層クラスタリング）が同じ3分割を出している**のは、
+§6 の分類が検定の偶然ではないことの傍証になる。
+
+**(b) 検体クラスタリングの第一分割は GFP vs 残り、つまり KRAS の有無。**
+これは §5 の「PC1 はバッチ軸」と矛盾しない。PC1 は分散の34%を説明する1方向にすぎず、
+全ピークの相関構造で見ると GFP が最も離れる。KRAS が DMSO より GFP から遠いことも、
+「KRAS群・DMSO群がともに KRAS 発現・非阻害」という群構成と整合する。
+ただし **trametinib 群は群内がまとまらない**（008 が DMSO 側に入る）。
+薬剤の効き方に検体差があるか、008 の処理に問題があった可能性がある。曝露条件の記録確認を推奨。
+
+**(c) 検体 006 は外れ値であり、唯一の対照群に含まれている。**
+z>2 のピークが 87 個（他検体は 0–18 個）。§5 で PC1=+30.1 と突出していたのと同じ現象。
+GFP は対比1 の唯一の対照なので、**この外れ値はすべての KRAS/GFP 比に影響する。**
+ただし 006 を外して再計算しても SAH・UDP-HexNAc・N1,N8-diAcSpd・Adenine・Carnitine の比は
+ほとんど変わらない（むしろ比は同じか大きくなる）ので、**これらの結論は 006 に依存していない。**
+例外は **S7P で、006 を外すと p=0.0055 → 0.0563** と有意水準を割る。
+S7P の対比1 側は 006 に依存しているので、「KRAS で 2.4倍」とは書かない方がよい。
+S7P の根拠は対比2（trametinib 0.58x, q=0.092）に置くべきである。
+
+**(d) 検体 001 に夾雑物の混入がある。**
+HCA 最上位クラスター Line 1–13 は、Nicotine、Phthalic acid（可塑剤）、Triethanolamine、
+Morpholine、Cyclohexylamine、Hexylamine、Benzoic acid と、内因性代謝物でない物質が並び、
+Line 1–20 の 11 行で 001 が最大値を取る。**001（KRAS 群）で単独の混入イベントがあったと考えられる。**
+§6-2(f) で Aspartame が対比1 の3位に入ることを系統誤差の警告として挙げたが、
+HCA はその発生源の一つが検体 001 であることを示している。
+内因性代謝物への影響は本データでは評価できないが、001 を含む KRAS 群の平均は
+この混入の影響を受けている可能性がある。
+
+### 7-3. 7章の限界
+
+- 標準化値（有効数字3桁）からの再計算。元のピーク面積値は参照していない。
+- N.D. が eps(0) 置換されているため、検出率の低いピークでは z 値が人工的な分布になる。
+  実際、1検体のみ検出のピークは z=3.17 に張り付く。z>2 の計数にはこれが含まれる。
+- 検体クラスタリングは average linkage・1−Pearson で本解析が計算したもの。
+  HMT の図2 の樹形図（EMF/EPS 画像）とは照合していない。
+- 「夾雑物」の判定は化合物名からの推測で、試薬・器具の記録とは照合していない。
+- 006 と 001 を外した解析は感度分析であり、検体を除外した結果を主たる結果として採用すべきとは
+  言っていない。除外の可否は実験記録（測定記録、細胞数、回収状況）と合わせて判断する必要がある。
+
+## 8. 未確認のまま残っているデータ
+
+- xlsx 内の 代謝経路分類シート、HMDB 物性分類シート、Appendix（未読）
+  ※ PCA 主成分得点・因子負荷量は §5、表2 の492ピークは §6、HCA ヒートマップは §7 で確認済み
 - Figures/（16図の EPS/EMF）、Graphs/（ピーク別グラフ EPS 492件・EMF 254件以上）は未閲覧
