@@ -20,6 +20,10 @@
 | KRAS で上昇し MEK 阻害で低下する代謝物群が存在する | 両対比 *P*<0.05 の16件のうち 14件が KRAS↑/tram↓、同方向は 0件、二項検定 *P*=0.0042 | 中 |
 | S7P は MEK 依存 | trametinib 0.59x, *P*=0.00035, **FDR q=0.101**（閾値 0.10 のすぐ上）。leave-one-out は全パターンで *P*<0.05（492中3件のみ） | 中 |
 | 糖ヌクレオチドが PC2（KRAS 軸）に沿ってまとまる | UDP-GlcA 4位, UDP-HexNAc 17位, CMP-NeuNAc 18位/492 | 中 |
+| **糖ヌクレオチド9種がセットとして KRAS で上昇し、MEK 阻害で低下する** | セット単位 Δz +1.22 / −1.18、同サイズのランダムセットとの比較で **いずれも *P* = 0.001**。正規化法を変えても保たれる | **強**（本データで最も強い所見） |
+| 効果量は解析上の選択に頑健 | 4通りの正規化で SAH 0.39→0.36、S7P 2.44→2.30、N1,N8-diAcSpd 7.84→7.46 とほぼ不変 | 強 |
+| Creatine / Phosphocreatine が KRAS で上昇し MEK 阻害で戻らない | ともに 3.60x、正規化非依存。セット perm *P* = 0.013（対比1）/ 0.855（対比2） | 中 |
+| Cystathionine が KRAS で低下 | 0.56x、正規化非依存。SAH 低下と転硫経路上で向きが一致 | 中 |
 
 ### B. 書けない（データが支えない）
 
@@ -27,13 +31,25 @@
   → 492ピーク全体（両対比が計算できた351件）の log2 比の相関は Pearson *r* = −0.067 (*P*=0.21)、Spearman ρ = +0.016 (*P*=0.76)。全体としては巻き戻っていない。
 - ❌「SAM/SAH 比が KRAS で上昇し MEK 阻害で正常化する」
   → 比は確かにそう動くが、分子と分母が別々の理由で動いた数値上の一致。SAM と SAH を分けて示す。
-- ❌「UDP-HexNAc が有意に上昇する」
+- ❌「UDP-HexNAc が有意に上昇する」（単一代謝物としては）
   → **フル桁で *P*=0.060、FDR q=0.27**。492ピークの中では個別に有意ではない。
   （旧ドラフトの *P*=0.053 は報告書の丸め値から計算した誤り。報告書記載の 0.060 が正しい。）
+  → ただし細胞数補正を行うと3通りすべてで *P* = 0.025–0.028 になる。「補正すれば有意」は
+  後付けの選択になりうるので単独では使わず、**糖ヌクレオチドセットの所見（A欄）として書く。**
+
+- ❌「Aspartame が KRAS で低下する」など、夾雑物・ハンドリング由来が疑われる所見
+  → Aspartame は補正前 *P*=0.0003 だが、細胞数補正で 0.053–0.078 に崩れる。
+  検体間の大域的なずれに乗っているだけで群特異的な差ではない。**所見から外す。**
+  Carnitine、Adenine、各種ジペプチド（Thr-Asp, Ala-Ala, Ala-Hyp, Tyr-Arg）も同様。
+
+- ❌「TCA 回路が KRAS–MEK 軸で動く」
+  → セット単位で対比1 Δz −1.06（*P*=0.019）、対比2 Δz −1.09（*P*=0.017）。
+  **KRAS で下がり、MEK 阻害でさらに下がる**ので、「KRAS で上昇し MEK 阻害で戻る」型ではない。
 - ❌「ヘキソサミン生合成経路が活性化している」
   → 静的プール量であり、フラックスではない。GlcNAc-1P は不変（1.20x, *P*=0.46）。
 - ❌「S7P 上昇＝ペントースリン酸経路の活性化」
-  → R5P・Ru5P・6PG が動いていない。加えて S7P の KRAS 側は検体006に依存（除外で *P*=0.056）。
+  → R5P・Ru5P・6PG が動いていない。**セット単位の検定でも対比1 *P* = 0.247 で有意でない。**
+  加えて S7P の KRAS 側は検体006に依存（除外で *P*=0.056）。S7P は単独の所見として扱う。
 - ❌ KRAS 群と DMSO 群を合算した n=6 での検定
   → GFP がバッチA にしかないため交絡する。
 
@@ -175,7 +191,7 @@ DMSO contrast; sedoheptulose 7-phosphate and XMP were nonetheless the only two p
 that contrast, together with β-hydroxyisovaleric acid, whose significance survived removal
 of any single replicate.
 
-### Nucleotide sugars co-vary with KRAS status
+### Nucleotide sugars co-vary with KRAS status in a MEK-dependent manner
 
 Nucleotide sugars ranked among the highest PC2 loadings: UDP-glucuronic acid (+0.94, rank
 4 of 492), UDP-HexNAc (+0.88, rank 17), CMP-N-acetylneuraminate (+0.88, rank 18),
@@ -185,9 +201,27 @@ GlcNAc-6-phosphate in one contiguous block. UDP-HexNAc was 3.84-fold higher in
 KRAS-expressing cells, but this did not reach significance (*P* = 0.060, *q* = 0.27), and
 GlcNAc-1-phosphate was unchanged (1.21-fold, *P* = 0.45) (Fig. 1c). The peak at
 *m/z* 606.075 was annotated as both UDP-N-acetylglucosamine and UDP-N-acetylgalactosamine
-and is therefore reported as UDP-HexNAc. We therefore regard the
-coordinated behaviour of the nucleotide-sugar pool as a hypothesis to be tested by
-flux measurement rather than as an established increase in hexosamine biosynthesis.
+and is therefore reported as UDP-HexNAc. Because single-peak tests are underpowered at *n* = 3, we also tested the nucleotide-sugar
+pool as a set. The mean *z* score of nine nucleotide sugars was higher in KRAS-expressing
+cells than in GFP controls (Δ*z* = +1.22) and lower in trametinib-treated than in
+DMSO-treated cells (Δ*z* = −1.18); referred to 4,000 random sets of the same size, both
+differences gave *P* = 0.001 (Fig. S2a), and both were preserved under three alternative
+normalisations. By the same test, the pentose-phosphate set did not differ between
+KRAS-expressing and control cells (*P* = 0.25), whereas the TCA-cycle set was lower in both
+contrasts (*P* = 0.019 and 0.017) and so does not follow the KRAS–MEK pattern. We therefore
+regard the coordinated elevation of the nucleotide-sugar pool, and its reversal by MEK
+inhibition, as the most robust signal in this dataset, while noting that pool sizes do not
+establish increased hexosamine biosynthetic flux.
+
+Because relative areas were not normalised to cell number, every comparison was repeated
+after median, probabilistic-quotient and total-signal normalisation. Fold changes were
+essentially unchanged (for example SAH 0.39- to 0.36-fold, sedoheptulose 7-phosphate 2.44-
+to 2.30-fold), whereas *P* values moved by up to two orders of magnitude, and the set of
+peaks passing the false-discovery threshold changed substantially (Fig. S2b, c). We
+therefore report effect sizes and set-level concordance rather than treating any single
+false-discovery-rate list as definitive. One peak annotated as aspartame, which was among
+the most significant in the uncorrected analysis, lost significance under every
+normalisation and is reported as a handling-related artefact rather than a finding.
 
 ---
 
@@ -213,6 +247,19 @@ Benjamini–Hochberg *q* values for all 492 annotated peaks in both contrasts.
 
 **Supplementary Table S2.** Leave-one-replicate-out sensitivity analysis for both contrasts
 (each of the 12 samples removed in turn). （＝ `HMT034_TableS2_sensitivity.csv`）
+
+**Supplementary Figure S2. Robustness of the findings and statistical power.**
+(**a**) Metabolite-set tests. Each peak was standardised across the 12 samples; the mean
+*z* score of each set was compared between groups, and the observed difference was
+referred to 4,000 random sets of the same size (competitive permutation). *P* values are
+shown where < 0.05. (**b**, **c**) Because relative areas are not normalised to cell
+number, the analysis was repeated after three normalisations (median, PQN and total-signal).
+Fold changes are essentially unchanged (**b**) whereas *P* values move by up to two orders
+of magnitude (**c**); Aspartame, which is significant only without normalisation, behaves as
+a handling-related artefact. (**d**) Monte-Carlo power (20,000 simulations) at the
+multiple-testing-corrected threshold, using the observed median within-group s.d.
+of 0.29 log₂. At three replicates per group the power to detect a two-fold change is 0.01.
+（＝ `HMT034_FigureS2_robustness.png` / `.pdf`）
 
 **Supplementary Figure S1. Technical quality of the CE-FTMS run.**
 (**a**) Internal standard peak areas for all 12 samples in anion and cation mode; shading
@@ -278,14 +325,81 @@ hexosamine biosynthetic activity.
 
 ## 5. 次にやるべき実験（優先順）
 
-1. **生物学的反復の追加**（別日・別継代で KRAS/GFP、同一バッチ内に trametinib/DMSO も入れる）
-   → バッチ交絡が消え、4群を1回の実験で比較できる。これが最も効く。
-2. **¹³C₆-グルコース／¹³C₅-グルタミン トレーサー** → UDP-HexNAc の合成速度を直接測る。
-   現在の「プールが増えている」は、合成増でも消費減でも説明がつく。
-3. **SAH 低下の分子表現型** → AHCY/MTAP の発現、global ヒストンメチル化（H3K27me3 等）。
-   SAH は methyltransferase の product inhibitor なので、低下は脱抑制を意味しうる。
-4. **O-GlcNAc 修飾の Western**（RL2 など） → 糖ヌクレオチド側の表現型の裏付け。
-5. **trametinib の用量・時間依存性** → 現在の1条件では MEK 依存性の強さを定量できない。
+### 優先度 0：実験ではなく記録の確認（今すぐ）
+
+**検体001〜012 の回収時細胞数の実測値。**
+相対面積値は細胞数で正規化されていない（§6 来歴）。推定される検体ごとの倍率は 0.72〜1.50倍で、
+検体006 が最大。実測値があれば再正規化して検証でき、なければ Limitations に書くしかない。
+これが埋まるかどうかで、どちらの解析を本文に出すかが決まる。
+
+### 優先度 1：2×2 要因デザインでの反復（これが最も効く）
+
+現在の設計には**対照の欠落**がある。GFP + trametinib の群がないため、
+「trametinib が SAM を下げるのは KRAS 依存か、どの細胞でも起きるか」を区別できない。
+
+| | DMSO | trametinib |
+|---|---|---|
+| **GFP** | （現 GFP に相当） | **欠落** |
+| **KRAS** | （現 DMSO に相当） | （現 trametinib に相当） |
+
+設計要件：
+
+- **4群すべてを同一バッチ・同一日に調製し、1回の測定ランに入れる** → PC1（34.2%）のバッチ軸が消える
+- **n = 6/群**（計24検体）。検出力解析（§11-3）より、多重比較補正下で2倍の効果に 0.43、
+  3倍に 0.94。観測された効果量（SAH 2.6倍、UDP-HexNAc 3.8倍、S7P 2.4倍、SAM 2.3倍）は
+  すべて n=6 でカバーできる。n=3 では2倍の効果の検出力が 0.01 しかない
+- **回収時細胞数を全検体で実測し、記録する**
+- 測定順序は群をまたいでランダム化し、QC 試料を定間隔で挿入するよう依頼する
+- 細胞数の実測値があれば、相対面積値を細胞数で割った値を一次エンドポイントにできる
+
+**事前登録すべき仮説**（探索ではなく検証として書けるようにする）：
+糖ヌクレオチドセット（9化合物）の KRAS による上昇と trametinib による低下、
+SAH の KRAS 依存・MEK 非依存の低下、SAM の trametinib による低下。
+
+### 優先度 2：糖ヌクレオチド系の因果づけ
+
+本データで最も強い所見（セット単位 *P* = 0.001）なので、ここに資源を集中する。
+
+a. **¹³C₆-グルコースおよび ¹⁵N-グルタミン トレーサー** → UDP-GlcNAc への標識流入を測る。
+   現在の「プールが増えている」は、合成増でも消費減でも説明がつく。これを分ける唯一の方法。
+b. **O-GlcNAc 修飾の Western**（RL2 / CTD110.6） → 下流表現型の裏づけ。
+   OSMI-1（OGT 阻害）、Thiamet-G（OGA 阻害）で双方向に動かす。
+c. **GFAT1（GFPT1）の発現・活性**、および DON / azaserine による HBP 阻害で
+   KRAS 表現型（増殖・遊走・管腔形成）が戻るか。
+
+**リンパ管内皮に固有の仮説として検討の価値がある点**：
+リンパ管内皮のマーカー分子は糖鎖修飾に強く依存する（podoplanin の O 型糖鎖、
+VEGFR-3 の N 型糖鎖、LYVE-1 のヒアルロナン結合）。糖ヌクレオチド供給の増加が
+これらの修飾を変えるなら、podoplanin–CLEC-2 を介した血小板との相互作用にも影響しうる。
+**ただしこれは本データからは一切示されていない仮説であり、検証するなら
+podoplanin の糖鎖修飾（移動度シフト／レクチンブロット）と血小板凝集能を直接測る必要がある。**
+
+### 優先度 3：SAH 低下（KRAS 特異的・MEK 非依存の軸）
+
+a. **AHCY / MTAP / MAT2A の発現**（qPCR・Western）
+b. **global ヒストンメチル化**（H3K27me3, H3K9me2, H3K4me3 の Western）
+   SAH は methyltransferase の product inhibitor なので、低下は脱抑制を意味しうる
+c. **因果の検証**：AHCY 阻害剤（3-deazaadenosine など）で SAH を戻したとき、
+   KRAS 表現型が打ち消されるか。「SAH 低下が原因か結果か」を分ける
+d. Cystathionine の低下（0.56x）とあわせ、**転硫経路（CBS/CTH）**の発現も見ておく
+
+### 優先度 4：ポリアミン・アセチル化
+
+N1,N8-diacetylspermidine 7.8倍、N1-acetylspermidine 5.8倍（いずれも KRAS で上昇、
+trametinib で低下）。SSAT1（SAT1）はアセチル化を担い、RAS/MYC の下流標的として知られる。
+
+a. **SAT1 の発現**（qPCR・Western）
+b. DFMO（ODC 阻害）でポリアミン枯渇したときに KRAS 表現型が変わるか
+
+### 優先度 5：trametinib の用量・時間依存性
+
+現在の1条件では MEK 依存性の強さを定量できない。
+濃度と曝露時間を振って、糖ヌクレオチドセットと SAM の用量反応を取る。
+
+### 優先度 6（低）：クレアチン系・TCA
+
+Creatine / Phosphocreatine の 3.6倍上昇は正規化非依存で、SAH と同じ MEK 非依存パターン。
+TCA は両対比とも低下。いずれも現時点では現象の記載にとどめ、優先度 1 の反復で再現を見る。
 
 ---
 
