@@ -173,7 +173,7 @@ are provided in Supplementary Table S2. Analyses were performed in Python 3.13
 ### Exploratory metabolomic profiling of KRAS-expressing HDLEC
 
 To ask whether KRAS expression reshapes the metabolism of lymphatic endothelial cells, we
-profiled 12 HDLEC samples by CE-FTMS, yielding 492 annotated peaks. Principal component
+profiled 12 HDLEC samples expressing KRAS Q61R or GFP by CE-FTMS, yielding 492 annotated peaks. Principal component
 analysis separated the two independent experiments along PC1 (34.2% of variance), whereas
 PC2 (18.4%) tracked KRAS status: the KRAS effect (KRAS minus GFP) and the MEK-inhibition
 effect (trametinib minus DMSO) were +19.9 and −8.9 along PC2, with a difference of only
@@ -185,7 +185,7 @@ each experiment.
 Among 379 peaks tested in the KRAS versus GFP contrast, 12 reached *q* < 0.10. These
 included S-adenosylhomocysteine (SAH), which fell to 0.39-fold of control
 (*P* = 0.0011, *q* = 0.050), whereas S-adenosylmethionine (SAM) was unchanged
-(1.00-fold, *P* = 1.00) (Fig. 1d, g). SAH was also one of only seven peaks whose
+(1.00-fold, *P* = 1.00) (Fig. 1e, h). SAH was also one of only seven peaks whose
 significance survived removal of any single replicate. Trametinib did not restore SAH
 (1.07-fold versus DMSO, *P* = 0.79) but lowered SAM to 0.43-fold
 (*P* = 0.0049), to below the level of GFP control cells (0.50-fold, *P* = 0.016).
@@ -211,42 +211,77 @@ binomial *P* = 0.0042) (Fig. 1b). This set included sedoheptulose 7-phosphate
 *q* value in that contrast, together with XMP), N¹,N⁸-diacetylspermidine (7.85-fold;
 0.68-fold), IMP, GMP, CMP, CDP, NMN, CDP-choline, glycerol 3-phosphate,
 3-hydroxy-3-methylglutaric acid, N-acetylglutamic acid and three γ-glutamyl dipeptides
-(Fig. 1e, f; Supplementary Table S1). No peak reached *q* < 0.10 in the trametinib versus
+(Fig. 1f, g; Supplementary Table S1). No peak reached *q* < 0.10 in the trametinib versus
 DMSO contrast; sedoheptulose 7-phosphate and XMP were nonetheless the only two peaks of
 that contrast, together with β-hydroxyisovaleric acid, whose significance survived removal
 of any single replicate.
 
-### Nucleotide sugars co-vary with KRAS status in a MEK-dependent manner
+### Pyrimidine nucleotides respond to KRAS and to MEK inhibition in opposite directions
+
+Because single-peak tests are underpowered at *n* = 3, we tested metabolite sets defined by
+the analytical provider's own pathway classification (62 sets) and by the HMDB property
+categories it supplies (30 sets), using a competitive permutation test against 20,000 random
+sets of the same size. The only set to survive correction for the number of sets tested was
+the pyrimidine group: its mean *z* score was higher in KRAS-expressing cells than in GFP
+controls (Δ*z* = +0.87, *P* = 0.012, *q* = 0.117) and lower in trametinib-treated than in
+DMSO-treated cells (Δ*z* = −1.39, *P* = 0.0002, *q* = 0.007); the provider's own
+"pyrimidine metabolism" cluster behaved the same way (Δ*z* = +0.67 and −0.86, *P* = 0.024 and
+0.005) (Fig. 1c, Fig. S2a). At the level of individual metabolites, CMP and CDP were elevated
+2.44- and 2.52-fold by KRAS (*P* = 0.017 and 0.036) and reduced to 0.48- and 0.52-fold by
+trametinib (*P* = 0.0063 and 0.027); UDP, CTP and uridine followed the same direction in both
+contrasts (Supplementary Table S1). Neither the KRAS contrast nor any individual pyrimidine
+reached *q* < 0.10, so the set-level result rests on the coordinated behaviour of the group
+rather than on any single assignment.
+
+### Nucleotide sugars follow the same direction, but the result depends on how the set is defined
 
 Nucleotide sugars ranked among the highest PC2 loadings: UDP-glucuronic acid (+0.94, rank
 4 of 492), UDP-HexNAc (+0.88, rank 17), CMP-N-acetylneuraminate (+0.88, rank 18),
-dTDP-glucose (+0.88), UDP (+0.87), CDP (+0.87) and GlcNAc-1-phosphate (+0.75, rank 53),
-and hierarchical clustering placed UDP-HexNAc, CMP-N-acetylneuraminate, dTDP-glucose and
+dTDP-glucose (+0.88) and GlcNAc-1-phosphate (+0.75, rank 53); the neighbouring loadings for
+UDP (+0.87) and CDP (+0.87) belong to pyrimidine nucleotides rather than to nucleotide sugars.
+Hierarchical clustering placed UDP-HexNAc, CMP-N-acetylneuraminate, dTDP-glucose and
 GlcNAc-6-phosphate in one contiguous block. UDP-HexNAc was 3.84-fold higher in
 KRAS-expressing cells, but this did not reach significance (*P* = 0.060, *q* = 0.27), and
-GlcNAc-1-phosphate was unchanged (1.21-fold, *P* = 0.45) (Fig. 1c). The peak at
+GlcNAc-1-phosphate was unchanged (1.21-fold, *P* = 0.45) (Fig. 1d). The peak at
 *m/z* 606.075 was annotated as both UDP-N-acetylglucosamine and UDP-N-acetylgalactosamine
-and is therefore reported as UDP-HexNAc. Because single-peak tests are underpowered at *n* = 3, we also tested the nucleotide-sugar
-pool as a set. The mean *z* score of nine nucleotide sugars was higher in KRAS-expressing
-cells than in GFP controls (Δ*z* = +1.22) and lower in trametinib-treated than in
-DMSO-treated cells (Δ*z* = −1.18); referred to 4,000 random sets of the same size, both
-differences gave *P* = 0.001 (Fig. S2a), and both were preserved under three alternative
-normalisations. By the same test, the pentose-phosphate set did not differ between
-KRAS-expressing and control cells (*P* = 0.25), whereas the TCA-cycle set was lower in both
-contrasts (*P* = 0.019 and 0.017) and so does not follow the KRAS–MEK pattern. We therefore
-regard the coordinated elevation of the nucleotide-sugar pool, and its reversal by MEK
-inhibition, as the most robust signal in this dataset, while noting that pool sizes do not
-establish increased hexosamine biosynthetic flux.
+and is therefore reported as UDP-HexNAc.
+
+Tested as a set, seven nucleotide sugars were higher in KRAS-expressing cells (Δ*z* = +1.12,
+*P* = 0.0067) and lower after MEK inhibition (Δ*z* = −1.07, *P* = 0.0094). This result,
+however, is sensitive to which compounds the set contains: the provider's own "amino sugar and
+nucleotide sugar metabolism" cluster, which also includes upstream sugar phosphates, gives
+*P* = 0.045 and 0.037, and the five compounds classified by HMDB as nucleotide sugars give
+*P* = 0.123 and 0.008, so that the KRAS contrast ranges from significant to non-significant
+depending on the definition used (Fig. S2c). We therefore report the direction and effect size
+of this set rather than treating its *P* value as established, and we note that pool sizes do
+not establish increased hexosamine biosynthetic flux. By the same test, the pentose-phosphate
+set did not differ between KRAS-expressing and control cells (*P* = 0.25), whereas the
+TCA-cycle set was lower in both contrasts (*P* = 0.026 and 0.0035) and so does not follow the
+KRAS–MEK pattern.
+
+### MEK inhibition lowers central metabolism broadly
+
+Set-level results for the trametinib contrast must be read against a general shift: of the 62
+pathway sets tested, 47 moved in the same (downward) direction, with a median Δ*z* of −0.48,
+and 28 reached *q* < 0.25, whereas no set reached *q* < 0.25 in the KRAS contrast (Fig. S2b).
+At the level of individual peaks the shift was modest — the median log₂ (trametinib/DMSO)
+across all peaks was −0.071 — but it was not uniform across the dataset: peaks assigned to a
+metabolic pathway fell further than those that were not (median log₂ −0.244 versus −0.048,
+Mann–Whitney *P* = 0.026), and this difference persisted after median normalisation
+(−0.080 versus +0.106, *P* = 0.039). Central metabolism is therefore reduced beyond any global
+change in signal intensity, but we cannot attribute the reduction of any individual pathway to
+inhibition of that pathway, and we do not describe the trametinib response as pathway-specific.
 
 Because relative areas were not normalised to cell number, every comparison was repeated
 after median, probabilistic-quotient and total-signal normalisation. Fold changes were
-essentially unchanged (for example SAH 0.39- to 0.36-fold, sedoheptulose 7-phosphate 2.44-
-to 2.30-fold), whereas *P* values moved by up to two orders of magnitude, and the set of
-peaks passing the false-discovery threshold changed substantially (Fig. S2b, c). We
-therefore report effect sizes and set-level concordance rather than treating any single
-false-discovery-rate list as definitive. One peak annotated as aspartame, which was among
-the most significant in the uncorrected analysis, lost significance under every
-normalisation and is reported as a handling-related artefact rather than a finding.
+essentially unchanged (across all 664 contrasts, *r* = 0.988 between raw and normalised log₂
+fold changes; for example SAH 0.39- to 0.36-fold, sedoheptulose 7-phosphate 2.44- to
+2.30-fold), whereas *P* values moved by up to two orders of magnitude and 119 of 664 crossed
+the 0.05 threshold (Fig. S2d, e). We therefore report effect sizes and set-level concordance
+rather than treating any single false-discovery-rate list as definitive. One peak annotated as
+aspartame, which was among the most significant in the uncorrected analysis, lost significance
+under every normalisation and is reported as a handling-related artefact rather than a finding.
+
 
 ---
 
