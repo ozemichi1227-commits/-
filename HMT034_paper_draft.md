@@ -88,13 +88,25 @@ Main の主張として立てるには最低限、以下のいずれかが要る
 ### Metabolome analysis
 
 Human dermal lymphatic endothelial cells (HDLEC) were assigned to four groups
-(n = 3 per group): KRAS-expressing cells, GFP-expressing control cells, and
-KRAS-expressing cells treated with trametinib or with DMSO vehicle.
-**[要補記（実験記録から）：KRAS 変異体の種別（G12V など）、発現系と GFP 対照のベクター骨格、
-trametinib の濃度・曝露時間・DMSO 終濃度、HDLEC の購入元/ロット・継代数・培地、
-播種密度、回収日（2セットが別日か）、および回収時細胞数の実測値（検体001〜012）]**
-**回収時細胞数は必須**：相対面積値は細胞数で正規化されていないため、検体間の回収細胞数の差が
-そのまま全代謝物に比例して乗る（検体006 の挙動の主要な候補）。
+(n = 3 per group): cells expressing **KRAS Q61R**, GFP-expressing control cells, and
+KRAS Q61R-expressing cells treated with trametinib or with DMSO vehicle.
+Cells were seeded at **1 × 10⁶ cells per 10-cm dish**. Where indicated,
+cells were treated with **trametinib (20 nM) or DMSO vehicle for 48 h**. The entire
+dish was harvested and used for metabolite extraction.
+Expression of the mutant and activation of the pathway were confirmed by immunoblot
+for phospho-ERK1/2 (ref. [single-cell paper], Fig. 4a), and abolition of ERK
+phosphorylation by trametinib at 20 nM was likewise confirmed (ref., Suppl. Fig. 4a).
+
+**[なお要補記：GFP 対照の構築物（既報の "Ctrl" と同一か）、遺伝子導入の方法と
+導入から回収までの日数、播種から回収までの時間、DMSO の終濃度、
+HDLEC の購入元/ロット・継代数・培地]**
+
+**[重要] 回収時の細胞数は記録されていない。** 「1 × 10⁶ cells」は播種数であり、
+48時間培養後の回収数ではない。相対面積値は細胞数で正規化されていないため、
+この点は Limitations に明記する（§4）。推定倍率の群間差は有意でなく
+（対比1 p = 0.77 / 0.99）、系統的な差はバッチ間にあり対比をバッチ内に
+限定することで相殺される（メモ §12-3）。
+
 The KRAS/GFP comparison and the trametinib/DMSO comparison were performed as two
 independent experiments; all statistical contrasts were therefore restricted to
 within-experiment comparisons.
