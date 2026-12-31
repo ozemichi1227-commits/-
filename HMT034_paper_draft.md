@@ -341,26 +341,96 @@ whereas 119 of 664 *P* values cross the 0.05 threshold.
 
 ---
 
-## 4. Discussion に入れるべき限界（英文草稿）
+## 4. Discussion（英文草稿）
+
+### 4-1. 本文
+
+We profiled the metabolome of human dermal lymphatic endothelial cells expressing
+KRAS Q61R, and of the same cells treated with the MEK1/2 inhibitor trametinib, and found
+that pyrimidine nucleotides move in opposite directions in the two contrasts. Expressed as a
+set, pyrimidines were the only group of metabolites to remain significant after correction
+for the number of sets tested, and the individual members showing the largest changes —
+CMP, CDP, UDP and CTP — were consistent in both experiments. Two further observations stand
+apart from this axis: S-adenosylhomocysteine fell with KRAS expression and was not restored
+by MEK inhibition, and the overall level of pathway-assigned metabolites was reduced by
+trametinib across most of the metabolic map.
+
+The pyrimidine result has a plausible and specific mechanistic basis. CAD, the multifunctional
+enzyme that catalyses the first three steps of de novo pyrimidine synthesis and contains the
+rate-limiting carbamoyl phosphate synthetase II activity, is phosphorylated at Thr456 by MAP
+kinase, which relieves feedback inhibition by UTP and increases sensitivity to activation by
+phosphoribosyl pyrophosphate (Graves et al., *Nature* 2000; Sigoillot et al., *J Biol Chem*
+2005). In that work, epidermal growth factor raised cellular UTP and inhibition of MAP kinase
+reversed the increase — the same direction of change that we observe here when KRAS is
+expressed and when MEK is inhibited. Our data are therefore consistent with the KRAS–MEK–ERK
+axis driving de novo pyrimidine synthesis in lymphatic endothelium through CAD, although we
+have not measured CAD phosphorylation and the correspondence remains inferential. Testing
+p-CAD (Thr456) in a design that includes a GFP plus trametinib arm would distinguish this
+from a non-specific consequence of growth arrest.
+
+The reduction of S-adenosylhomocysteine behaves differently from every other finding. It was
+the most significant change in the KRAS contrast (0.39-fold, *q* = 0.050), it was one of only
+seven peaks whose significance survived removal of any single replicate, and trametinib did
+not restore it. S-adenosylmethionine was unchanged by KRAS but was itself reduced by
+trametinib, so the two metabolites of the methionine cycle dissociate between the contrasts
+and the SAM/SAH ratio is uninformative here. A MEK-independent effect of KRAS points either
+to another effector arm or to a transcriptional change in the enzymes of this cycle; whether
+AHCY or MAT2A levels differ between the groups is directly testable by immunoblotting and
+would discriminate between altered enzyme abundance and altered flux.
+
+Nucleotide sugars moved in the same direction as pyrimidines in both contrasts, and
+UDP-HexNAc showed one of the largest individual effect sizes in the dataset (3.84-fold).
+We nonetheless report this result with more caution than its effect size alone would suggest,
+because its statistical support depends on which compounds are placed in the set: seven
+nucleotide sugars give *P* = 0.007, the analytical provider's broader cluster, which also
+contains upstream sugar phosphates, gives *P* = 0.045, and the five compounds classified by
+HMDB as nucleotide sugars give *P* = 0.123 in the KRAS contrast. An elevated hexosamine
+pathway is an attractive hypothesis in RAS-driven endothelium, but pool sizes do not establish
+flux, and we regard this as a direction worth testing rather than a result established here.
+
+The trametinib contrast requires a general caveat that applies to all of its findings. Of the
+62 pathway sets defined by the analytical provider, 47 moved downward, with a median
+difference of −0.48 in standardised units, and 28 reached *q* < 0.25, whereas no set reached
+*q* < 0.25 in the KRAS contrast. A drug that arrests proliferation will lower many metabolites
+at once, and a reduction confined to one pathway cannot be distinguished from this background
+by the present design. Two observations nonetheless argue that the reduction is not merely a
+change in overall signal: at the level of individual peaks the median shift was small
+(log₂ −0.071), and peaks assigned to a metabolic pathway fell further than those that were not
+(median log₂ −0.244 versus −0.048, *P* = 0.026), a difference that persisted after median
+normalisation (*P* = 0.039). Central metabolism is therefore reduced beyond any global change
+in extraction or abundance. We describe the trametinib response as a broad reduction with
+pyrimidines among the most affected groups, and we do not claim pathway specificity.
+
+### 4-2. 限界
 
 This metabolomic analysis is exploratory and has several limitations. Three biological
 replicates per group give limited power: 12 peaks reached *q* < 0.10 in the KRAS versus GFP
-contrast and none did so in the trametinib versus DMSO contrast. The KRAS/GFP and
-trametinib/DMSO comparisons were performed as separate experiments, which precludes direct
+contrast and none did so in the trametinib versus DMSO contrast. At this sample size, and at
+the multiple-testing-corrected threshold, a twofold difference in a metabolite with the
+observed median within-group variability is detected with a probability of about 0.01, so the
+absence of a finding for any individual metabolite carries little information. The KRAS/GFP
+and trametinib/DMSO comparisons were performed as separate experiments, which precludes direct
 comparison of absolute levels between them, and the leading principal component (34.2% of
-variance) separates these two experiments rather than tracking KRAS status.
+variance) separates these two experiments rather than tracking KRAS status. The design also
+lacks a GFP plus trametinib arm, so the effects of MEK inhibition reported here are measured
+only in KRAS-expressing cells and their dependence on KRAS cannot be assessed.
 
 Relative areas were normalised to internal standards but not to cell number, so differences
-in the number of cells harvested propagate proportionally to every metabolite. One control
-replicate showed a uniform elevation of all peaks (median +0.45 log₂ in anion and +0.59 log₂
-in cation mode; 87 peaks with *z* > 2, compared with 0–18 in all other samples), of which
-only about one quarter is attributable to its lower internal standard area; a difference in
-harvested cell number is the most likely remaining explanation. Sensitivity analysis showed
-that the SAH, nucleotide-sugar and polyamine findings were robust to its exclusion, whereas
-the KRAS-associated increase in sedoheptulose 7-phosphate was not. Exogenous compounds,
-including a plasticiser and other non-endogenous species, were among the most strongly
-ranked peaks in one sample, indicating a handling-related systematic difference that may
-inflate effect sizes; blank-extract data were not available to establish their origin.
+in the number of cells harvested propagate proportionally to every metabolite. Absolute
+concentrations were also supplied, but their denominator is the nominal number of cells
+seeded rather than a count made at harvest: for each of the 91 compounds that could be
+checked, the ratio of the reported concentration to the relative area was constant across all
+12 samples, so the conversion carries no per-sample cell number and yields identical fold
+changes and *P* values. One control replicate showed a uniform elevation of all peaks
+(median +0.45 log₂ in anion and +0.59 log₂ in cation mode; 87 peaks with *z* > 2, compared
+with 0–18 in all other samples), of which only about one quarter is attributable to its lower
+internal standard area; a difference in harvested cell number is the most likely remaining
+explanation. Sensitivity analysis showed that the SAH, nucleotide-sugar and polyamine findings
+were robust to its exclusion, whereas the KRAS-associated increase in sedoheptulose
+7-phosphate was not. Exogenous compounds, including a plasticiser and other non-endogenous
+species, were among the most strongly ranked peaks in one sample, indicating a
+handling-related systematic difference that may inflate effect sizes; blank-extract data were
+not available to establish their origin.
 
 In cation mode, five samples were re-analysed on a second day, and all three DMSO samples
 fell on that day, so measurement day is partially confounded with treatment group in that
@@ -368,11 +438,43 @@ mode. Using the anion run — in which all 12 samples were analysed together on 
 as a within-sample control, no day-specific systematic shift was detectable (*P* = 0.20),
 and the reduction of SAM by trametinib was reproduced within the second day alone; we
 nonetheless report the confounding explicitly. Peaks below the detection limit were treated
-as missing rather than zero, which removes the least abundant metabolites from the analysis.
+as missing rather than zero, which removes the least abundant metabolites from the analysis;
+among the compounds not detected in any sample were uracil, cytosine, thymine, thymidine and
+dTMP, so the pyrimidine set reported here is restricted to the nucleotides and does not
+include the free bases.
 
-Finally, metabolite pool sizes do not report pathway flux; isotope-tracing experiments
-will be required to establish whether the nucleotide-sugar changes reflect increased
-hexosamine biosynthetic activity.
+Of the 492 annotated peaks, 432 carried a single candidate assignment and 60 carried more
+than one; all of the individual metabolites discussed above were single-candidate
+assignments. Four nucleotide sugars could not be resolved between isomers, but in each case
+both candidates were themselves nucleotide sugars, so the set-level statement is unaffected
+by the ambiguity even though the individual identities are not established. Set-level results
+depend on how each set is defined, as the nucleotide-sugar analysis illustrates, and we
+therefore report results under more than one published classification rather than a single
+curated list.
+
+Finally, metabolite pool sizes do not report pathway flux. Isotope-tracing experiments will
+be required to establish whether the pyrimidine and nucleotide-sugar changes reflect altered
+de novo synthesis rather than altered consumption or turnover, and the mechanistic link to
+CAD phosphorylation proposed above remains to be tested directly.
+
+### 4-3. 文献（PubMed で確認済み・書誌の体裁は投稿先に合わせる）
+
+| # | 文献 | 用途 | DOI |
+|---|---|---|---|
+| 1 | Graves LM ら, *Nature* 403:328-32, 2000 | CAD が MAP キナーゼで調節される。EGF で UTP 上昇、MAPK 阻害で反転 | 10.1038/35002111 |
+| 2 | Sigoillot FD ら, *J Biol Chem* 280:25611-20, 2005 | CAD Thr-456 が MAP キナーゼのリン酸化部位 | 10.1074/jbc.M504581200 |
+| 3 | Kotsis DH ら, *Mol Cell Biochem* 301:69-81, 2007 | Thr456 (MAPK) と Ser1406 (PKA) の拮抗 | 10.1007/s11010-006-9398-x |
+| 4 | Huang M, Graves LM, *Cell Mol Life Sci* 60:321-36, 2003 | 総説：増殖因子シグナルによるピリミジン合成制御 | 10.1007/s000180300027 |
+| 5 | Homayun-Sepehr N ら, *JCI Insight* 6:e149831, 2021 | GSD 患者の KRAS p.G12V、リンパ管特異的 KRAS マウス、trametinib が表現型を抑制 | 10.1172/jci.insight.149831 |
+| 6 | McCarter AL, Dellinger MT, *J Vasc Anom* 4:e070, 2023 | **trametinib がヒト初代 LEC で VEGF-C 誘導の ERK1/2 リン酸化を阻害** | 10.1097/jova.0000000000000070 |
+| 7 | Xu Y ら, *Br J Dermatol* 196:35-49, 2026 | 脈管異常の精密医療の総説（MEK 阻害薬を含む） | 10.1093/bjd/ljag409 |
+
+出典は PubMed。文献5・6 は Introduction でも使えます。
+とくに **文献6 はヒト初代 LEC で trametinib が ERK を止めることを示しており**、
+本研究の薬剤濃度・細胞種の妥当性を支える外部の裏づけになります。
+
+本文中では、先生ご自身の既報と、投稿中のシングルセル論文（受理後）を
+Introduction と Methods で引用する想定です。
 
 ---
 
