@@ -149,6 +149,16 @@ days (+0.04 vs −0.05 log₂; Welch *P* = 0.20). Within the single anion run, i
 not associated with the per-sample median shift (Spearman ρ = −0.40, *P* = 0.20).
 Technical quality metrics are shown in Supplementary Fig. S1.
 
+The provider also supplied absolute concentrations (pmol per 10⁶ cells) for 116 compounds.
+The denominator is the nominal number of cells seeded, not a count made at harvest: for each
+of the 91 compounds that could be checked, the ratio of the reported concentration to the
+relative area was identical across all 12 samples (coefficient of variation < 0.1%), so the
+conversion applies one calibration factor per compound and carries no per-sample cell number.
+Fold changes and *P* values computed from the concentrations are therefore identical to those
+computed from relative areas (largest difference 1.7 × 10⁻⁶), and all analyses reported here
+use relative areas. Our fold changes and Welch's *t*-test *P* values agree with those the
+provider reports for the same comparisons (largest absolute difference in *P*, 5.2 × 10⁻⁶).
+
 ### Statistics
 
 Group comparisons used Welch's *t*-test on relative areas, computed separately for the two
