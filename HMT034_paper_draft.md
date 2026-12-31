@@ -96,27 +96,78 @@ Main の主張として立てるには最低限、以下のいずれかが要る
 
 ---
 
-## 1. Methods（英文草稿）
+## 1. Introduction（英文草稿）
+
+Somatic activating variants in RAS genes are found in a range of vascular anomalies, a
+heterogeneous group of tumours and malformations of the blood and lymphatic vasculature that
+can cause substantial morbidity and, in their severe forms, life-threatening complications.
+Among the lymphatic anomalies, activating KRAS variants have been identified in
+Gorham–Stout disease and in other complex lymphatic anomalies, and expression of mutant KRAS
+in the lymphatic endothelium of mice reproduces characteristic features of these disorders,
+including ectopic lymphatics in bone and loss of lymphatic valves
+(Homayun-Sepehr et al., *JCI Insight* 2021).
+
+These findings have made the RAS–MEK–ERK axis a therapeutic target. The MEK1/2 inhibitor
+trametinib suppresses the lymphatic phenotype in mouse models of Gorham–Stout disease and
+blocks VEGF-C-induced ERK1/2 phosphorylation in primary human lymphatic endothelial cells
+(Homayun-Sepehr et al., 2021; McCarter and Dellinger, *J Vasc Anom* 2023), and MEK inhibition
+is now used clinically in RAS-driven vascular anomalies (reviewed in Xu et al.,
+*Br J Dermatol* 2026). Not every consequence of mutant KRAS in lymphatic endothelium is
+expected to be reversed by MEK inhibition, however: in mice, KRAS^G12D^ drives lymphatic
+vessel enlargement through PI3Kα and lymphatic valve loss through MAPK, so the two downstream
+arms produce distinct phenotypes (Fernandes et al., *Dis Model Mech* 2026).
+
+In cancer, oncogenic KRAS reshapes metabolism, increasing glycolysis, glutaminolysis and the
+synthesis of fatty acids and nucleotides (reviewed in Kawada et al., *Int J Clin Oncol* 2017;
+Pupo et al., *Front Oncol* 2019). Whether comparable changes occur in lymphatic endothelial
+cells — a non-transformed cell type in which mutant KRAS produces malformation rather than
+malignancy — has not been examined, and the metabolic consequences of MEK inhibition in these
+cells are likewise unknown. Because trametinib is given to patients for months or years, what
+it does to endothelial metabolism is of more than mechanistic interest.
+
+Here we profiled the metabolome of human dermal lymphatic endothelial cells expressing
+KRAS Q61R, and of the same cells treated with trametinib, using capillary electrophoresis
+time-of-flight mass spectrometry. The study is exploratory, with three biological replicates
+per group, and we report effect sizes and the concordance of metabolite sets between the two
+contrasts rather than relying on any single significance threshold. The same cell model has
+been characterised transcriptionally at single-cell resolution, where KRAS Q61R was associated
+with a partial endothelial-to-mesenchymal transition and premature senescence [先行論文 —
+受理後に引用]; the present work asks what accompanies those changes at the level of
+metabolites.
+
+---
+
+## 2. Methods（英文草稿）
 
 ### Metabolome analysis
 
-Human dermal lymphatic endothelial cells (HDLEC) were assigned to four groups
-(n = 3 per group): cells expressing **KRAS Q61R**, GFP-expressing control cells, and
-KRAS Q61R-expressing cells treated with trametinib or with DMSO vehicle.
-Cells were seeded at **1 × 10⁶ cells per 10-cm dish**. Where indicated,
-cells were treated with **trametinib (20 nM) or DMSO vehicle for 48 h**. The entire
-dish was harvested and used for metabolite extraction.
-Expression of the mutant and activation of the pathway were confirmed by immunoblot
-for phospho-ERK1/2 (ref. [single-cell paper], Fig. 4a), and abolition of ERK
-phosphorylation by trametinib at 20 nM was likewise confirmed (ref., Suppl. Fig. 4a).
+Human dermal lymphatic endothelial cells (HDLEC; PromoCell, Heidelberg, Germany) expressing
+KRAS Q61R or AcGFP alone were generated as described for the single-cell transcriptomic study
+of the same model [先行論文 — 受理後に引用]. In brief, cDNA encoding Q61R-mutant KRAS
+(NM_004985.5) was chemically synthesised and cloned into pLVSIN-EF1α-AcGFP-C1 (Takara Bio,
+Otsu, Japan) to give N-terminally AcGFP-tagged KRAS Q61R; an empty vector expressing AcGFP
+alone served as the control. Cells were transduced with lentivirus and selected with
+puromycin to obtain stably transduced populations.
 
-**[なお要補記：GFP 対照の構築物（既報の "Ctrl" と同一か）、遺伝子導入の方法と
-導入から回収までの日数、播種から回収までの時間、DMSO の終濃度、
-HDLEC の購入元/ロット・継代数・培地]**
+Four groups were analysed (n = 3 per group): KRAS Q61R-expressing cells, AcGFP-expressing
+control cells, and KRAS Q61R-expressing cells treated with trametinib or with DMSO vehicle.
+Cells were seeded at 1 × 10⁶ cells per 10-cm dish and, where indicated, treated with
+trametinib (20 nM; ChemScene, Monmouth Junction, NJ, USA) or DMSO vehicle for 48 h. The
+entire dish was harvested and used for metabolite extraction. Expression of the mutant and
+activation of the pathway were confirmed by immunoblot for phospho-ERK1/2, and abolition of
+ERK phosphorylation by trametinib at 20 nM was likewise confirmed, in the single-cell study
+of this model [先行論文 — 受理後に引用].
+
+**[なお要補記]** DMSO の終濃度、遺伝子導入から播種までの日数、HDLEC のロットと継代数。
+先行論文の trametinib 実験は **6-well プレートに 1 × 10⁶ cells/well** であり、
+本測定の **10 cm ディッシュに 1 × 10⁶ cells**（面積あたり約6分の1）とは密度が異なる。
+回収時のコンフルエンシーが先行論文の条件と同じとは限らないため、Methods では
+本測定の条件のみを記載し、先行論文の免疫ブロットは「同じ細胞モデルで確認済み」
+という位置づけで引用する。
 
 **[重要] 回収時の細胞数は記録されていない。** 「1 × 10⁶ cells」は播種数であり、
 48時間培養後の回収数ではない。相対面積値は細胞数で正規化されていないため、
-この点は Limitations に明記する（§4）。推定倍率の群間差は有意でなく
+この点は Limitations に明記する（§5）。推定倍率の群間差は有意でなく
 （対比1 p = 0.77 / 0.99）、系統的な差はバッチ間にあり対比をバッチ内に
 限定することで相殺される（メモ §12-3）。
 
@@ -178,7 +229,7 @@ are provided in Supplementary Table S2. Analyses were performed in Python 3.13
 
 ---
 
-## 2. Results（英文草稿）
+## 3. Results（英文草稿）
 
 ### Exploratory metabolomic profiling of KRAS-expressing HDLEC
 
@@ -295,7 +346,7 @@ under every normalisation and is reported as a handling-related artefact rather 
 
 ---
 
-## 3. Figure legend（英文草稿）
+## 4. Figure legend（英文草稿）
 
 **Figure 1. Exploratory metabolomic profiling of KRAS Q61R-expressing HDLEC.**
 (**a**) Principal component analysis of the 12 samples, as reported by the analytical provider.
@@ -341,7 +392,7 @@ whereas 119 of 664 *P* values cross the 0.05 threshold.
 
 ---
 
-## 4. Discussion（英文草稿）
+## 5. Discussion（英文草稿）
 
 ### 4-1. 本文
 
@@ -468,8 +519,12 @@ CAD phosphorylation proposed above remains to be tested directly.
 | 5 | Homayun-Sepehr N ら, *JCI Insight* 6:e149831, 2021 | GSD 患者の KRAS p.G12V、リンパ管特異的 KRAS マウス、trametinib が表現型を抑制 | 10.1172/jci.insight.149831 |
 | 6 | McCarter AL, Dellinger MT, *J Vasc Anom* 4:e070, 2023 | **trametinib がヒト初代 LEC で VEGF-C 誘導の ERK1/2 リン酸化を阻害** | 10.1097/jova.0000000000000070 |
 | 7 | Xu Y ら, *Br J Dermatol* 196:35-49, 2026 | 脈管異常の精密医療の総説（MEK 阻害薬を含む） | 10.1093/bjd/ljag409 |
+| 8 | Fernandes LM ら, *Dis Model Mech* 19:dmm052932, 2026 | **KrasG12D は PI3Kα 経由で管の拡張、MAPK 経由で弁の喪失**。下流2経路が別の表現型を出す | 10.1242/dmm.052932 |
+| 9 | Kawada K ら, *Int J Clin Oncol* 22:651-9, 2017 | 総説：KRAS 駆動がんの代謝リプログラミング（核酸合成の亢進を含む） | 10.1007/s10147-017-1156-4 |
+| 10 | Pupo E ら, *Front Oncol* 9:848, 2019 | 総説：KRAS による代謝再配線。ヌクレオチド生合成の律速酵素の亢進 | 10.3389/fonc.2019.00848 |
 
-出典は PubMed。文献5・6 は Introduction でも使えます。
+出典は PubMed。文献5〜10 は Introduction で使います。文献8 は SAH が MEK 非依存である所見の
+解釈（KRAS の別のエフェクター腕）を支えます。
 とくに **文献6 はヒト初代 LEC で trametinib が ERK を止めることを示しており**、
 本研究の薬剤濃度・細胞種の妥当性を支える外部の裏づけになります。
 
@@ -478,12 +533,12 @@ Introduction と Methods で引用する想定です。
 
 ---
 
-## 5. 次にやるべき実験（優先順）
+## 6. 次にやるべき実験（優先順）
 
 ### 優先度 0：実験ではなく記録の確認（今すぐ）
 
 **検体001〜012 の回収時細胞数の実測値。**
-相対面積値は細胞数で正規化されていない（§6 来歴）。推定される検体ごとの倍率は 0.72〜1.50倍で、
+相対面積値は細胞数で正規化されていない（§7 来歴）。推定される検体ごとの倍率は 0.72〜1.50倍で、
 検体006 が最大。実測値があれば再正規化して検証でき、なければ Limitations に書くしかない。
 これが埋まるかどうかで、どちらの解析を本文に出すかが決まる。
 
@@ -558,7 +613,7 @@ TCA は両対比とも低下。いずれも現時点では現象の記載にと�
 
 ---
 
-## 6. 本ドラフトの来歴
+## 7. 本ドラフトの来歴
 
 - 数値の出典：Dropbox `/Michioストレージ/論文関係/●HMT結果/GIFUU-HMT-034/`
   の測定データ xlsx（表2・表3・図1 主成分得点・図1 因子負荷量・図2 HeatMap）と報告書 PDF、
