@@ -1,6 +1,6 @@
 # HMT-034 論文用ドラフト（HDLEC メタボローム）
 
-作成 2026-12-16、**2026-12-28 改訂**。数値はすべて GIFUU-HMT-034 測定データから本解析が再計算したもの。
+作成 2026-12-16、2026-12-28 改訂、**2026-12-31 再改訂**。数値はすべて GIFUU-HMT-034 測定データから本解析が再計算したもの。
 **改訂版は HMT 追加提供ファイル `GIFUU-HMT-034_追加情報.xlsx`（生ピーク面積値＋内部標準値）のフル桁データに基づく。**
 報告書 表2 の丸め値に由来する誤差は解消済み。詳細と限界は `HMT034_2axis_memo.md` §10 を参照。
 
@@ -15,16 +15,16 @@
 | 主張 | 根拠 | 強さ |
 |---|---|---|
 | KRAS 発現により SAH が低下する | 0.39x, *P*=0.0011, **FDR q=0.050**（492中の q<0.10 通過12件）。leave-one-out でも全パターンで *P*<0.05（492中7件のみ） | 強 |
-| SAH の低下は MEK 阻害で戻らない | trametinib/DMSO 1.04x, *P*=0.87 | 強 |
+| SAH の低下は MEK 阻害で戻らない | trametinib/DMSO 1.07x, *P*=0.79 | 強 |
 | trametinib は SAM を低下させる（対照 GFP より低い） | 0.43x *P*=0.0049／vs GFP 0.50x *P*=0.016。同一測定日（11/25）内でも trametinib 009 は DMSO 3検体すべてを下回る | 強 |
 | KRAS で上昇し MEK 阻害で低下する代謝物群が存在する | 両対比 *P*<0.05 の16件のうち 14件が KRAS↑/tram↓、同方向は 0件、二項検定 *P*=0.0042 | 中 |
 | S7P は MEK 依存 | trametinib 0.59x, *P*=0.00035, **FDR q=0.101**（閾値 0.10 のすぐ上）。leave-one-out は全パターンで *P*<0.05（492中3件のみ） | 中 |
 | 糖ヌクレオチドが PC2（KRAS 軸）に沿ってまとまる | UDP-GlcA 4位, UDP-HexNAc 17位, CMP-NeuNAc 18位/492 | 中 |
 | **ピリミジン／ヌクレオチド供給が KRAS で上昇し、MEK 阻害で低下する** | HMDB "Pyrimidine bases"（10化合物）Δz +0.87 (*P*=0.012) / −1.39 (*P*=0.0002, **q=0.007**)。**セット間の多重比較を通過する唯一のセット**。HMT「ピリミジンの代謝」でも同方向 | **強**（セット単位で最も頑健） |
-| 糖ヌクレオチドが KRAS で上昇し MEK 阻害で低下する | 真の糖ヌクレオチド7化合物で Δz +1.12 (*P*=0.0095) / −1.07 (*P*=0.0085)。**ただし定義依存**：HMT 公式区分では *P*=0.047 (q=0.50)、HMDB の5化合物区分では *P*=0.114 で非有意 | **中**（定義依存性を明記する） |
+| 糖ヌクレオチドが KRAS で上昇し MEK 阻害で低下する | 真の糖ヌクレオチド7化合物で Δz +1.12 (*P*=0.0067) / −1.07 (*P*=0.0094)。**ただし定義依存**：HMT 公式区分では *P*=0.045 (q=0.50)、HMDB の5化合物区分では *P*=0.123 で非有意 | **中**（定義依存性を明記する） |
 | セット単位の主張は帰属の曖昧さの影響を受けにくい | 糖ヌクレオチドのうち4種は異性体を区別できないが、4種すべて両候補とも糖ヌクレオチド | 中 |
 | 主要所見の帰属は確実 | 492ピーク中432（87.8%）が単一候補。SAM・SAH・S7P・ポリアミン・クレアチン・TCA・Cystathionine はすべて単一候補 | 強 |
-| 効果量は解析上の選択に頑健 | 4通りの正規化で SAH 0.39→0.36、S7P 2.44→2.30、N1,N8-diAcSpd 7.84→7.46 とほぼ不変 | 強 |
+| 効果量は解析上の選択に頑健 | 4通りの正規化で SAH 0.39→0.36、S7P 2.44→2.30、N1,N8-diAcSpd 7.85→7.46 とほぼ不変 | 強 |
 | Creatine / Phosphocreatine が KRAS で上昇し MEK 阻害で戻らない | ともに 3.60x、正規化非依存。セット perm *P* = 0.013（対比1）/ 0.855（対比2） | 中 |
 | Cystathionine が KRAS で低下 | 0.56x、正規化非依存。SAH 低下と転硫経路上で向きが一致 | 中 |
 
@@ -38,7 +38,8 @@
   → **フル桁で *P*=0.060、FDR q=0.27**。492ピークの中では個別に有意ではない。
   （旧ドラフトの *P*=0.053 は報告書の丸め値から計算した誤り。報告書記載の 0.060 が正しい。）
   → ただし細胞数補正を行うと3通りすべてで *P* = 0.025–0.028 になる。「補正すれば有意」は
-  後付けの選択になりうるので単独では使わず、**糖ヌクレオチドセットの所見（A欄）として書く。**
+  後付けの選択になりうるので単独では使わない。セットとしての所見（A欄）に含めるが、
+  **セット定義によって *P* が 0.007〜0.123 まで動くことを本文に明記する**（Fig. S2c）。
 
 - ❌「Aspartame が KRAS で低下する」など、夾雑物・ハンドリング由来が疑われる所見
   → Aspartame は補正前 *P*=0.0003 だが、細胞数補正で 0.053–0.078 に崩れる。
@@ -46,7 +47,7 @@
   Carnitine、Adenine、各種ジペプチド（Thr-Asp, Ala-Ala, Ala-Hyp, Tyr-Arg）も同様。
 
 - ❌「TCA 回路が KRAS–MEK 軸で動く」
-  → セット単位で対比1 Δz −1.06（*P*=0.019）、対比2 Δz −1.09（*P*=0.017）。
+  → HMT 公式「クエン酸回路」セットで対比1 Δz −0.96（*P*=0.026）、対比2 Δz −1.16（*P*=0.0035）。
   **KRAS で下がり、MEK 阻害でさらに下がる**ので、「KRAS で上昇し MEK 阻害で戻る」型ではない。
 
 - ❌「trametinib が特定の経路を抑制する」（経路名を特定した主張）
@@ -61,7 +62,8 @@
 - ❌「ヘキソサミン生合成経路が活性化している」
   → 静的プール量であり、フラックスではない。GlcNAc-1P は不変（1.20x, *P*=0.46）。
 - ❌「S7P 上昇＝ペントースリン酸経路の活性化」
-  → R5P・Ru5P・6PG が動いていない。**セット単位の検定でも対比1 *P* = 0.247 で有意でない。**
+  → R5P・Ru5P・6PG が動いていない。**HMT 公式「ペントースリン酸パスウェイ」セットでも
+  対比1 *P* = 0.243 で有意でない。**
   加えて S7P の KRAS 側は検体006に依存（除外で *P*=0.056）。S7P は単独の所見として扱う。
 - ❌ KRAS 群と DMSO 群を合算した n=6 での検定
   → GFP がバッチA にしかないため交絡する。
@@ -79,8 +81,13 @@
    実測の全体的な押し上げ（+0.45／+0.59 log2）の 22–24% しか説明しない（Figure S1d）。
    相対面積値が細胞数で正規化されていない（面積÷内部標準のみ）ため、**回収細胞数の差が最有力の候補**。回収時細胞数の実測値が要る。
 4. **検体001 に夾雑物混入**（Nicotine, Phthalic acid, Triethanolamine 等が001で突出） → 同上。
-5. **trametinib 群の群内不均一**（008 が DMSO 側にクラスタ） → 曝露条件の記録を確認のうえ記載。
-6. **trametinib の濃度・曝露時間が報告書に無い** → Methods に必ず補う（現在は未確認）。
+5. **trametinib 群の群内不均一**（008 が DMSO 側にクラスタ） → 曝露条件は確認済み（下記6）。
+   群内差の原因は不明のまま。Limitations に記載する。
+6. ~~trametinib の濃度・曝露時間が報告書に無い~~ → **解決（2026-12-31）**。
+   20 nM・48時間。先行論文（シングルセル）原稿の Methods と、野澤先生の回答が一致。
+   細胞株の作製法（pLVSIN-EF1α-AcGFP-C1、レンチウイルス、ピューロマイシン選択）と
+   対照構築物（AcGFP 単独＝先行論文の "Ctrl"）も確定。
+   **残る未確認は DMSO の終濃度と、選択完了から播種までの日数の2点。**
 7. **DMSO 群3検体がすべてカチオン再測定日（11/25）に測定されている** → 設計上の交絡として Limitations に明記。
    検証では影響が検出されなかったが（上記2）、交絡自体は隠さず書く。
 
@@ -89,10 +96,14 @@
 現状の推奨は **Supplementary、あるいは Main に置くなら "exploratory metabolomic profiling" と明示**。
 Main の主張として立てるには最低限、以下のいずれかが要る。
 
-- 独立した生物学的反復（別日・別継代）での SAH 低下と糖ヌクレオチド上昇の再現
-- ¹³C-グルコースまたは ¹³C-グルタミン トレーサーによる HBP フラックスの直接測定
+- 独立した生物学的反復（別日・別継代）での SAH 低下と**ピリミジン上昇**の再現
+- **p-CAD (Thr456) / total CAD の Western**（ERK→CAD→de novo ピリミジン合成の機序）
+- ¹³C-グルコースまたは ¹³C-グルタミン トレーサーによるフラックスの直接測定
 - SAH 低下に対応する分子表現型（例：global H3K27me3/H3K9me2、O-GlcNAc 修飾の Western）
 - MTAP/AHCY など SAH 代謝酵素の発現確認
+
+> 追加測定を行わない前提での実施計画は `HMT034_追加実験計画_測定なし版.md`、
+> 手順は `HMT034_実験手順書.md` にある。本節（§6）は予算を確保できた場合の計画。
 
 ---
 
@@ -223,9 +234,28 @@ clustering (peak-wise standardisation to μ = 0, σ = 1) were performed by HMT. 
 component analysis was additionally recomputed separately for anion- and cation-mode peaks
 to test whether the leading component reflected the analytical batch.
 Concordance of direction between the two contrasts was assessed by an exact binomial test
-on peaks reaching *P* < 0.05 in both. Sensitivity analyses excluding individual replicates
-are provided in Supplementary Table S2. Analyses were performed in Python 3.13
-(SciPy 1.18).
+on peaks reaching *P* < 0.05 in both.
+
+Metabolite sets were tested as follows. Each peak detected in all 12 samples was
+log₂-transformed and standardised across the 12 samples to zero mean and unit variance
+(315 peaks). For a given set, the mean *z* score of its members was computed for each sample,
+and the difference between group means was taken as the test statistic. This observed
+difference was referred to the distribution obtained from 20,000 randomly drawn sets of the
+same size from all 315 standardised peaks (competitive permutation), and the two-sided
+*P* value was the proportion of random sets with an absolute difference at least as large.
+Sets were taken from two classifications supplied with the measurement data and were not
+curated by us: the provider's metabolic pathway clusters (62 sets with at least four detected
+members) and the HMDB major property categories (30 sets with at least four detected members).
+*P* values were corrected across all sets within each classification using the
+Benjamini–Hochberg procedure. Because set membership is itself a modelling choice, the
+nucleotide-sugar set was additionally tested under four alternative definitions
+(Supplementary Figure S2c).
+
+Because relative areas are not normalised to cell number, all peak-level and set-level
+analyses were repeated after median, probabilistic-quotient and total-signal normalisation;
+the agreement between raw and normalised results is shown in Supplementary Figure S2d, e.
+Sensitivity analyses excluding individual replicates are provided in Supplementary Table S2.
+Analyses were performed in Python 3.13 (SciPy 1.18, NumPy, matplotlib).
 
 ---
 
@@ -246,7 +276,7 @@ each experiment.
 Among 379 peaks tested in the KRAS versus GFP contrast, 12 reached *q* < 0.10. These
 included S-adenosylhomocysteine (SAH), which fell to 0.39-fold of control
 (*P* = 0.0011, *q* = 0.050), whereas S-adenosylmethionine (SAM) was unchanged
-(1.00-fold, *P* = 1.00) (Fig. 1e, h). SAH was also one of only seven peaks whose
+(1.00-fold, *P* = 0.996) (Fig. 1e, h). SAH was also one of only seven peaks whose
 significance survived removal of any single replicate. Trametinib did not restore SAH
 (1.07-fold versus DMSO, *P* = 0.79) but lowered SAM to 0.43-fold
 (*P* = 0.0049), to below the level of GFP control cells (0.50-fold, *P* = 0.016).
@@ -563,12 +593,24 @@ Introduction と Methods で引用する想定です。
 - 細胞数の実測値があれば、相対面積値を細胞数で割った値を一次エンドポイントにできる
 
 **事前登録すべき仮説**（探索ではなく検証として書けるようにする）：
-糖ヌクレオチドセット（9化合物）の KRAS による上昇と trametinib による低下、
-SAH の KRAS 依存・MEK 非依存の低下、SAM の trametinib による低下。
+**ピリミジンヌクレオチドセットの KRAS による上昇と trametinib による低下**、
+SAH の KRAS 依存・MEK 非依存の低下、SAM の trametinib による低下、
+糖ヌクレオチドセット（**UDP・CDP を含まない7化合物**）の同方向の変化。
 
-### 優先度 2：糖ヌクレオチド系の因果づけ
+### 優先度 2a：ピリミジン合成の因果づけ（**最優先に変更**）
 
-本データで最も強い所見（セット単位 *P* = 0.001）なので、ここに資源を集中する。
+セット間の多重比較を通過する唯一の所見（HMDB "Pyrimidine bases"、対比2 *q* = 0.007）。
+既知の機序（ERK が CAD Thr456 をリン酸化 → de novo ピリミジン合成、Graves 2000）があり、
+**Western だけで検証に入れる**ため、費用対効果が最も高い。
+
+a. **p-CAD (Thr456) / total CAD の Western**（2×2 の4群で）
+b. **¹⁵N-グルタミンまたは ¹³C-アスパラギン酸トレーサー** → de novo 合成への標識流入
+c. CAD ノックダウンまたは PALA / leflunomide による経路阻害で KRAS 表現型が戻るか
+
+### 優先度 2b：糖ヌクレオチド系の因果づけ
+
+セット定義により *P* が 0.007〜0.123 まで動くため、**優先度を 2a より下げた**。
+ただし UDP-HexNAc の効果量（3.84倍）は本データで最大級であり、放棄はしない。
 
 a. **¹³C₆-グルコースおよび ¹⁵N-グルタミン トレーサー** → UDP-GlcNAc への標識流入を測る。
    現在の「プールが増えている」は、合成増でも消費減でも説明がつく。これを分ける唯一の方法。
@@ -604,7 +646,8 @@ b. DFMO（ODC 阻害）でポリアミン枯渇したときに KRAS 表現型が
 ### 優先度 5：trametinib の用量・時間依存性
 
 現在の1条件では MEK 依存性の強さを定量できない。
-濃度と曝露時間を振って、糖ヌクレオチドセットと SAM の用量反応を取る。
+濃度と曝露時間を振って、**ピリミジンセット**と SAM の用量反応を取る。
+先行論文には 100 nM の条件もあるため、20 / 100 nM の比較から入れる。
 
 ### 優先度 6（低）：クレアチン系・TCA
 
@@ -629,6 +672,20 @@ TCA は両対比とも低下。いずれも現時点では現象の記載にと�
     入れ替わっていることを発見。生面積値は正しく、本改訂では修正済み。
   - 相対面積値は「面積 ÷ 内部標準 ÷ 試料量」ではなく **面積 ÷ 内部標準のみ**であることを
     4,765 セル全数照合で確認。Methods を訂正した。
+- **2026-12-31 再改訂**：主な変更は以下。
+  - HMT 測定データの「代謝経路分類」「HMDB物性分類」シートから公式分類を抽出し、
+    62＋30 セットで再検定した（メモ §14）。
+  - **自前の「糖ヌクレオチド9化合物」セットに UDP・CDP を誤って含めていたことが判明。**
+    両者はピリミジンヌクレオチドである。報告していた *P*=0.0007/0.0017 は過大で、
+    真の7化合物では *P*=0.0067/0.0094。「本データで最も強い所見」という格付けを撤回した。
+  - セット単位で最も頑健なのは **HMDB "Pyrimidine bases"**（対比2 *q*=0.007、
+    セット間補正を通過する唯一のセット）。Results と Figure 1 の主軸を差し替えた。
+  - trametinib は62経路中47経路を押し下げており、**特異的とは書けない**ことを明記。
+    ただし経路代謝物は非経路ピークより大きく下がり（*P*=0.026）、
+    中央値正規化後も残る（*P*=0.039）ため、全体的な信号変化だけでは説明されない。
+  - 表3「定量結果」(pmol/10⁶ cells) を検証（メモ §15）。91化合物すべてで相対面積値との比が
+    12検体を通じて一定（CV 0.000%）＝分母は播種時の公称値。HMT 自身の Ratio・p 値とも一致。
+  - 先行論文（シングルセル）原稿から Methods を補完。Introduction と Discussion を執筆。
 - **[要補記]** と書いた箇所は、報告書・追加ファイルのいずれにも記載がなく、実験記録からしか
   埋められない項目。埋まるまで投稿原稿に数値を入れないこと。とくに**回収時細胞数の実測値**は
   検体006 の解釈に直結する。
