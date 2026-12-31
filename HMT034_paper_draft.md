@@ -398,6 +398,20 @@ replicates; dots are individual samples. Welch's *t*-test within each experiment
 comparison for sedoheptulose 7-phosphate in (**f**) is sensitive to one control replicate
 (Supplementary Table S2).
 
+**Supplementary Figure S1. Technical quality of the measurement.**
+(**a**) Internal standard peak areas for all 12 samples in anion mode (single run, 26 November 2026)
+and cation mode. Shading marks the five samples re-analysed in cation mode on 25 November.
+(**b**) Day-specific shift in cation mode, isolated for each sample as the difference between its
+median cation and median anion log₂ deviation from the other 11 samples, using the single-day
+anion run as a within-sample control. The shift did not differ between the two cation days
+(+0.04 versus −0.05 log₂; Welch *P* = 0.20); hatched bars are 25 November. (**c**) Per-sample
+median shift in anion mode against injection order within the single anion run, showing no
+within-run drift (Spearman ρ = −0.40, *P* = 0.20). (**d**) Sample 006. Its observed uniform
+elevation relative to the other 11 samples (+0.45 log₂ in anion and +0.59 log₂ in cation mode)
+is compared with the elevation predicted from its lower internal standard area alone, which
+accounts for only about one quarter of the observed shift in each mode. Bar colours in
+(**b**) and (**c**) denote experimental group.
+
 **Supplementary Table S1.** Relative areas, fold changes, Welch's *t*-test *P* values and
 Benjamini–Hochberg *q* values for all 492 annotated peaks in both contrasts.
 （＝ `HMT034_492peak_screen.csv`）
