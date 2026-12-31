@@ -252,19 +252,25 @@ normalisation and is reported as a handling-related artefact rather than a findi
 
 ## 3. Figure legend（英文草稿）
 
-**Figure 1. Exploratory metabolomic profiling of KRAS-expressing HDLEC.**
-(**a**) Principal component analysis of 492 annotated peaks across 12 samples
-(n = 3 per group). PC1 separates the two independent experiments; PC2 tracks KRAS status.
+**Figure 1. Exploratory metabolomic profiling of KRAS Q61R-expressing HDLEC.**
+(**a**) Principal component analysis of the 12 samples, as reported by the analytical provider.
+PC1 separates the two independent experiments; PC2 tracks KRAS status.
 (**b**) Relationship between the KRAS effect (log₂ KRAS/GFP) and the MEK-inhibition effect
 (log₂ trametinib/DMSO) for 351 peaks quantifiable in both contrasts. Red, peaks reaching
 *P* < 0.05 in both contrasts and elevated by KRAS (14 of 16 concordant peaks are reduced by
-trametinib; exact binomial *P* = 0.0042). (**c**) Nucleotide sugars, expressed as fold change
-relative to the GFP group. (**d**) SAM and SAH, relative to GFP. (**e–g**) Individual
-metabolites illustrating MEK-dependent (**e**, **f**) and MEK-independent (**g**)
-responses. Bars are mean ± s.d. of three biological replicates; dots are individual samples.
-Welch's *t*-test within each experiment: **P* < 0.05, ***P* < 0.01, ****P* < 0.001;
-n.s., not significant. Note that the KRAS versus GFP comparison for sedoheptulose
-7-phosphate in (**e**) is sensitive to one control replicate (Supplementary Table S2).
+trametinib; exact binomial *P* = 0.0042). Dashed green line, median log₂ (trametinib/DMSO)
+across all peaks (−0.071), shown so that changes can be read against the overall shift.
+(**c**) Pyrimidine nucleotides and (**d**) nucleotide sugars, each metabolite shown as the
+log₂ fold change within its own experiment. The two contrasts come from separate experiments
+with their own controls and are therefore not normalised to a common reference. Set-level
+competitive permutation tests are quoted above each panel; for nucleotide sugars the result
+depends on how the set is defined, and the alternatives are shown in Supplementary Figure S2c.
+(**e**) S-adenosylmethionine and S-adenosylhomocysteine, which move in opposite contrasts.
+(**f–h**) Individual metabolites, as measured. Bars are mean ± s.d. of three biological
+replicates; dots are individual samples. Welch's *t*-test within each experiment:
+**P* < 0.05, ***P* < 0.01, ****P* < 0.001; n.s., not significant. Note that the KRAS versus GFP
+comparison for sedoheptulose 7-phosphate in (**f**) is sensitive to one control replicate
+(Supplementary Table S2).
 
 **Supplementary Table S1.** Relative areas, fold changes, Welch's *t*-test *P* values and
 Benjamini–Hochberg *q* values for all 492 annotated peaks in both contrasts.
@@ -273,43 +279,20 @@ Benjamini–Hochberg *q* values for all 492 annotated peaks in both contrasts.
 **Supplementary Table S2.** Leave-one-replicate-out sensitivity analysis for both contrasts
 (each of the 12 samples removed in turn). （＝ `HMT034_TableS2_sensitivity.csv`）
 
-**Supplementary Figure S2. Robustness of the findings and statistical power.**
-(**a**) Metabolite-set tests. Each peak was standardised across the 12 samples; the mean
-*z* score of each set was compared between groups, and the observed difference was
-referred to 4,000 random sets of the same size (competitive permutation). *P* values are
-shown where < 0.05. (**b**, **c**) Because relative areas are not normalised to cell
-number, the analysis was repeated after three normalisations (median, PQN and total-signal).
-Fold changes are essentially unchanged (**b**) whereas *P* values move by up to two orders
-of magnitude (**c**); Aspartame, which is significant only without normalisation, behaves as
-a handling-related artefact. (**d**) Monte-Carlo power (20,000 simulations) at the
-multiple-testing-corrected threshold, using the observed median within-group s.d.
-of 0.29 log₂. At three replicates per group the power to detect a two-fold change is 0.01.
-（＝ `HMT034_FigureS2_robustness.png` / `.pdf`）
-
-**Supplementary Figure S1. Technical quality of the CE-FTMS run.**
-(**a**) Internal standard peak areas for all 12 samples in anion and cation mode; shading
-marks the five samples re-analysed in cation mode on 25 November 2026.
-(**b**) Day-specific shift in cation mode, isolated for each sample as the difference between
-its median cation and median anion log₂ deviation from the other 11 samples; the anion run
-contains no between-day component and therefore serves as a within-sample control. The shift
-does not differ between cation days (Welch *P* = 0.20). (**c**) Injection order within the
-single anion run versus the per-sample median shift (Spearman ρ = −0.40, *P* = 0.20).
-(**d**) Sample 006: the observed global elevation relative to the other 11 samples compared
-with the elevation predicted from its low internal standard area; the internal standard
-accounts for only 22% (anion) and 24% (cation) of the observed shift.
-（＝ `HMT034_FigureS1_technical.png` / `.pdf`）
-
-Leave-one-out の結果は FDR とおおむね一致した。**どの1検体を除いても *P* < 0.05 を保つのは、
-対比1 で 7/492、対比2 で 3/492。** 対比1 の7件は Adenine, Aspartame,
-N-Acetylgalactosamine 4-sulfate-1, S-(2-Carboxyethyl)cysteine, **S-Adenosylhomocysteine**,
-Thr-Asp, Tyr-Arg（いずれも FDR q<0.10 の12件に含まれる）。
-対比2 の3件は **Sedoheptulose 7-phosphate**, **XMP**, β-Hydroxyisovaleric acid-1
-（前2者は対比2 の q 最小値 0.101 の2件と一致）。
-**独立した2つの頑健性指標（BH-FDR と leave-one-out）が同じ集合を指している**ことは、
-Results で一文述べる価値がある。
-
-**Supplementary Figure S1.** PCA loadings and hierarchical clustering heatmap.
-（＝ `HMT034_PCA_loadings.png` と `HMT034_HCA.png`）
+**Supplementary Figure S2. Set definition, the global shift, and the effect of normalisation.**
+(**a**) Metabolite-set tests using the analytical provider's own pathway classification and the
+HMDB property categories it supplies (asterisked). Each peak was standardised across the 12
+samples; the mean *z* score of each set was compared between groups and referred to 20,000
+random sets of the same size (competitive permutation). *q*, Benjamini–Hochberg adjusted across
+all sets tested in each classification. (**b**) Distribution of set-level differences across all
+62 pathway sets. Under MEK inhibition 47 of 62 sets shift down (median Δ*z* = −0.48), so changes
+in any one pathway must be read against this general shift. (**c**) The nucleotide-sugar result
+under four set definitions, showing that the KRAS contrast ranges from *P* = 0.001 to *P* = 0.123
+depending on which compounds are included. The first row includes UDP and CDP, which are
+pyrimidine nucleotides rather than nucleotide sugars; they are excluded from the figures.
+(**d**, **e**) Because relative areas are not normalised to cell number, all 664 contrasts were
+recomputed after median normalisation. Fold changes are essentially unchanged (*r* = 0.988)
+whereas 119 of 664 *P* values cross the 0.05 threshold.
 
 ---
 
