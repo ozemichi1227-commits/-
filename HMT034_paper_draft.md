@@ -261,7 +261,7 @@ Analyses were performed in Python 3.13 (SciPy 1.18, NumPy, matplotlib).
 
 ## 3. Results（英文草稿）
 
-### Exploratory metabolomic profiling of KRAS-expressing HDLEC
+### Exploratory metabolomic profiling of KRAS Q61R-expressing HDLEC
 
 To ask whether KRAS expression reshapes the metabolism of lymphatic endothelial cells, we
 profiled 12 HDLEC samples expressing KRAS Q61R or GFP by CE-FTMS, yielding 492 annotated peaks. Principal component
@@ -289,7 +289,7 @@ counterparts (0.79- and 0.79-fold). The SAM/SAH ratio in trametinib-treated cell
 despite both metabolites being approximately half of control, and we do not interpret this
 ratio further.
 
-### A subset of KRAS-responsive metabolites is MEK-dependent
+### A subset of KRAS-responsive metabolites is reduced by MEK inhibition
 
 Across all 492 peaks, the KRAS effect and the MEK-inhibition effect were not correlated
 (Pearson *r* = −0.067, *P* = 0.21; Spearman ρ = +0.016, *P* = 0.76, on log₂ ratios),
@@ -424,7 +424,7 @@ whereas 119 of 664 *P* values cross the 0.05 threshold.
 
 ## 5. Discussion（英文草稿）
 
-### 4-1. 本文
+### 5-1. 本文
 
 We profiled the metabolome of human dermal lymphatic endothelial cells expressing
 KRAS Q61R, and of the same cells treated with the MEK1/2 inhibitor trametinib, and found
@@ -482,7 +482,7 @@ normalisation (*P* = 0.039). Central metabolism is therefore reduced beyond any 
 in extraction or abundance. We describe the trametinib response as a broad reduction with
 pyrimidines among the most affected groups, and we do not claim pathway specificity.
 
-### 4-2. 限界
+### 5-2. 限界
 
 This metabolomic analysis is exploratory and has several limitations. Three biological
 replicates per group give limited power: 12 peaks reached *q* < 0.10 in the KRAS versus GFP
@@ -538,7 +538,7 @@ be required to establish whether the pyrimidine and nucleotide-sugar changes ref
 de novo synthesis rather than altered consumption or turnover, and the mechanistic link to
 CAD phosphorylation proposed above remains to be tested directly.
 
-### 4-3. 文献（PubMed で確認済み・書誌の体裁は投稿先に合わせる）
+### 5-3. 文献（PubMed で確認済み・書誌の体裁は投稿先に合わせる）
 
 | # | 文献 | 用途 | DOI |
 |---|---|---|---|
