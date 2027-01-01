@@ -393,7 +393,12 @@ PC1 separates the two independent experiments; PC2 tracks KRAS status.
 *P* < 0.05 in both contrasts and elevated by KRAS (14 of 16 concordant peaks are reduced by
 trametinib; exact binomial *P* = 0.0042). Dashed green line, median log₂ (trametinib/DMSO)
 across all peaks (−0.071), shown so that changes can be read against the overall shift.
-(**c**) Pyrimidine nucleotides and (**d**) nucleotide sugars, each metabolite shown as the
+(**c**) Pyrimidine nucleotides, preceded by two metabolites upstream of the nucleotide pool
+(dotted divider): aspartate, the substrate of the aspartate transcarbamylase activity of CAD,
+and N-carbamoyl-L-aspartate, the product of the first two CAD-catalysed reactions. Both fall
+with KRAS while the nucleotides rise — a pattern that a rise in flux through CAD can produce,
+but that pool sizes alone cannot distinguish from unchanged CAD activity (see Discussion).
+(**d**) Nucleotide sugars. In both panels each metabolite is shown as the
 log₂ fold change within its own experiment. The two contrasts come from separate experiments
 with their own controls and are therefore not normalised to a common reference. Set-level
 competitive permutation tests are quoted above each panel; for nucleotide sugars the result
