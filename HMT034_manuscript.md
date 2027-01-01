@@ -36,8 +36,10 @@ lowered 47 of 62 pathway sets; this shift was larger for pathway-assigned peaks 
 remainder (*P* = 0.026) and persisted after normalisation (*P* = 0.039).
 
 **Conclusions.** In lymphatic endothelial cells, KRAS Q61R and MEK inhibition move pyrimidine
-nucleotides in opposite directions, which is consistent with ERK-dependent activation of de
-novo pyrimidine synthesis through CAD. The fall in S-adenosylhomocysteine is KRAS-specific and
+nucleotides in opposite directions, compatible with ERK-dependent activation of de novo
+pyrimidine synthesis through CAD; however, N-carbamoyl-L-aspartate, the immediate product of
+CAD, moved in the opposite direction (0.46-fold with KRAS, *q* = 0.075), so pool sizes alone
+do not establish this mechanism. The fall in S-adenosylhomocysteine is KRAS-specific and
 MEK-independent. These exploratory findings need confirmation in a design that includes a GFP
 plus trametinib arm and that records cell number at harvest.
 
@@ -258,6 +260,14 @@ contrasts (Supplementary Table S1). Neither the KRAS contrast nor any individual
 reached *q* < 0.10, so the set-level result rests on the coordinated behaviour of the group
 rather than on any single assignment.
 
+One metabolite upstream of the nucleotide pool moved in the opposite direction.
+N-carbamoyl-L-aspartate, the product of the first two CAD-catalysed reactions, fell to
+0.46-fold of control in KRAS-expressing cells (*P* = 0.0022, *q* = 0.075) — one of the 12
+peaks reaching *q* < 0.10 in that contrast — and to 0.50-fold in trametinib-treated cells
+(*P* = 0.12). Aspartate, its precursor, was also lower with KRAS (0.71-fold, *P* = 0.023,
+*q* = 0.193). Dihydroorotate and orotate were not among the detected peaks, so the segment
+between N-carbamoyl-L-aspartate and the nucleotide pool could not be examined.
+
 ### Nucleotide sugars follow the same direction, but the result depends on how the set is defined
 
 Nucleotide sugars ranked among the highest PC2 loadings: UDP-glucuronic acid (+0.94, rank
@@ -328,11 +338,26 @@ kinase, which relieves feedback inhibition by UTP and increases sensitivity to a
 phosphoribosyl pyrophosphate (Graves et al., *Nature* 2000; Sigoillot et al., *J Biol Chem*
 2005). In that work, epidermal growth factor raised cellular UTP and inhibition of MAP kinase
 reversed the increase — the same direction of change that we observe here when KRAS is
-expressed and when MEK is inhibited. Our data are therefore consistent with the KRAS–MEK–ERK
-axis driving de novo pyrimidine synthesis in lymphatic endothelium through CAD, although we
-have not measured CAD phosphorylation and the correspondence remains inferential. Testing
-p-CAD (Thr456) in a design that includes a GFP plus trametinib arm would distinguish this
-from a non-specific consequence of growth arrest.
+expressed and when MEK is inhibited. One observation does not fit this reading straightforwardly.
+N-carbamoyl-L-aspartate, the immediate product of the carbamoyl phosphate synthetase II and
+aspartate transcarbamylase activities of CAD, was among the 12 peaks reaching *q* < 0.10 in
+the KRAS contrast, but it was reduced rather than increased (0.46-fold, *q* = 0.075), as was
+its precursor aspartate (0.71-fold). A steady-state pool can fall while flux through it rises,
+if consumption by the downstream reactions increases more than production, and the concurrent
+fall in aspartate is compatible with increased consumption; but the same pattern would arise
+if CAD activity were unchanged or reduced and the nucleotide pools rose for another reason,
+such as slower utilisation. Pool sizes alone cannot separate these.
+
+Our data are therefore compatible with, but do not establish, the KRAS–MEK–ERK axis driving
+de novo pyrimidine synthesis in lymphatic endothelium through CAD: we have not measured CAD
+phosphorylation, and the one upstream intermediate we could measure moves against the
+hypothesis. Testing p-CAD (Thr456) in a design that includes a GFP plus trametinib arm would
+discriminate the two readings — phosphorylation that rises with KRAS and is abolished by
+trametinib would favour activation with drainage of the upstream pool, whereas unchanged
+phosphorylation would indicate that the pyrimidine changes are not explained by CAD.
+Independently, rescue by exogenous uridine of a blockade of dihydroorotate dehydrogenase or
+aspartate transcarbamylase would test whether the KRAS phenotype depends on de novo
+pyrimidine synthesis at all.
 
 The reduction of S-adenosylhomocysteine behaves differently from every other finding. It was
 the most significant change in the KRAS contrast (0.39-fold, *q* = 0.050), it was one of only

@@ -20,7 +20,7 @@
 | KRAS で上昇し MEK 阻害で低下する代謝物群が存在する | 両対比 *P*<0.05 の16件のうち 14件が KRAS↑/tram↓、同方向は 0件、二項検定 *P*=0.0042 | 中 |
 | S7P は MEK 依存 | trametinib 0.59x, *P*=0.00035, **FDR q=0.101**（閾値 0.10 のすぐ上）。leave-one-out は全パターンで *P*<0.05（492中3件のみ） | 中 |
 | 糖ヌクレオチドが PC2（KRAS 軸）に沿ってまとまる | UDP-GlcA 4位, UDP-HexNAc 17位, CMP-NeuNAc 18位/492 | 中 |
-| **ピリミジン／ヌクレオチド供給が KRAS で上昇し、MEK 阻害で低下する** | HMDB "Pyrimidine bases"（10化合物）Δz +0.87 (*P*=0.012) / −1.39 (*P*=0.0002, **q=0.007**)。**セット間の多重比較を通過する唯一のセット**。HMT「ピリミジンの代謝」でも同方向 | **強**（セット単位で最も頑健） |
+| **ピリミジン／ヌクレオチド供給が KRAS で上昇し、MEK 阻害で低下する** | HMDB "Pyrimidine bases"（10化合物）Δz +0.87 (*P*=0.012) / −1.39 (*P*=0.0002, **q=0.007**)。**セット間の多重比較を通過する唯一のセット**。HMT「ピリミジンの代謝」でも同方向。**ただし CAD の直接産物 N-カルバモイルアスパラギン酸は KRAS で 0.456倍・*q*=0.075 と逆向き** | **強**（セット単位で最も頑健。機序は未確定） |
 | 糖ヌクレオチドが KRAS で上昇し MEK 阻害で低下する | 真の糖ヌクレオチド7化合物で Δz +1.12 (*P*=0.0067) / −1.07 (*P*=0.0094)。**ただし定義依存**：HMT 公式区分では *P*=0.045 (q=0.50)、HMDB の5化合物区分では *P*=0.123 で非有意 | **中**（定義依存性を明記する） |
 | セット単位の主張は帰属の曖昧さの影響を受けにくい | 糖ヌクレオチドのうち4種は異性体を区別できないが、4種すべて両候補とも糖ヌクレオチド | 中 |
 | 主要所見の帰属は確実 | 492ピーク中432（87.8%）が単一候補。SAM・SAH・S7P・ポリアミン・クレアチン・TCA・Cystathionine はすべて単一候補 | 強 |
@@ -323,6 +323,14 @@ contrasts (Supplementary Table S1). Neither the KRAS contrast nor any individual
 reached *q* < 0.10, so the set-level result rests on the coordinated behaviour of the group
 rather than on any single assignment.
 
+One metabolite upstream of the nucleotide pool moved in the opposite direction.
+N-carbamoyl-L-aspartate, the product of the first two CAD-catalysed reactions, fell to
+0.46-fold of control in KRAS-expressing cells (*P* = 0.0022, *q* = 0.075) — one of the 12
+peaks reaching *q* < 0.10 in that contrast — and to 0.50-fold in trametinib-treated cells
+(*P* = 0.12). Aspartate, its precursor, was also lower with KRAS (0.71-fold, *P* = 0.023,
+*q* = 0.193). Dihydroorotate and orotate were not among the detected peaks, so the segment
+between N-carbamoyl-L-aspartate and the nucleotide pool could not be examined.
+
 ### Nucleotide sugars follow the same direction, but the result depends on how the set is defined
 
 Nucleotide sugars ranked among the highest PC2 loadings: UDP-glucuronic acid (+0.94, rank
@@ -456,11 +464,26 @@ kinase, which relieves feedback inhibition by UTP and increases sensitivity to a
 phosphoribosyl pyrophosphate (Graves et al., *Nature* 2000; Sigoillot et al., *J Biol Chem*
 2005). In that work, epidermal growth factor raised cellular UTP and inhibition of MAP kinase
 reversed the increase — the same direction of change that we observe here when KRAS is
-expressed and when MEK is inhibited. Our data are therefore consistent with the KRAS–MEK–ERK
-axis driving de novo pyrimidine synthesis in lymphatic endothelium through CAD, although we
-have not measured CAD phosphorylation and the correspondence remains inferential. Testing
-p-CAD (Thr456) in a design that includes a GFP plus trametinib arm would distinguish this
-from a non-specific consequence of growth arrest.
+expressed and when MEK is inhibited. One observation does not fit this reading straightforwardly.
+N-carbamoyl-L-aspartate, the immediate product of the carbamoyl phosphate synthetase II and
+aspartate transcarbamylase activities of CAD, was among the 12 peaks reaching *q* < 0.10 in
+the KRAS contrast, but it was reduced rather than increased (0.46-fold, *q* = 0.075), as was
+its precursor aspartate (0.71-fold). A steady-state pool can fall while flux through it rises,
+if consumption by the downstream reactions increases more than production, and the concurrent
+fall in aspartate is compatible with increased consumption; but the same pattern would arise
+if CAD activity were unchanged or reduced and the nucleotide pools rose for another reason,
+such as slower utilisation. Pool sizes alone cannot separate these.
+
+Our data are therefore compatible with, but do not establish, the KRAS–MEK–ERK axis driving
+de novo pyrimidine synthesis in lymphatic endothelium through CAD: we have not measured CAD
+phosphorylation, and the one upstream intermediate we could measure moves against the
+hypothesis. Testing p-CAD (Thr456) in a design that includes a GFP plus trametinib arm would
+discriminate the two readings — phosphorylation that rises with KRAS and is abolished by
+trametinib would favour activation with drainage of the upstream pool, whereas unchanged
+phosphorylation would indicate that the pyrimidine changes are not explained by CAD.
+Independently, rescue by exogenous uridine of a blockade of dihydroorotate dehydrogenase or
+aspartate transcarbamylase would test whether the KRAS phenotype depends on de novo
+pyrimidine synthesis at all.
 
 The reduction of S-adenosylhomocysteine behaves differently from every other finding. It was
 the most significant change in the KRAS contrast (0.39-fold, *q* = 0.050), it was one of only
