@@ -110,10 +110,12 @@ Somatic activating variants in RAS genes are found in a range of vascular anomal
 heterogeneous group of tumours and malformations of the blood and lymphatic vasculature that
 can cause substantial morbidity and, in their severe forms, life-threatening complications.
 Among the lymphatic anomalies, activating KRAS variants have been identified in
-Gorham–Stout disease and in other complex lymphatic anomalies, and expression of mutant KRAS
+Gorham–Stout disease and in other complex lymphatic anomalies (Nozawa et al.,
+*J Hum Genet* 2020; Homayun-Sepehr et al., *JCI Insight* 2021), and expression of mutant KRAS
 in the lymphatic endothelium of mice reproduces characteristic features of these disorders,
-including ectopic lymphatics in bone and loss of lymphatic valves
-(Homayun-Sepehr et al., *JCI Insight* 2021).
+including ectopic lymphatics in bone and loss of lymphatic valves (Homayun-Sepehr et al.,
+2021). The Q61R variant modelled here was the first somatic KRAS variant identified in a
+Gorham–Stout disease lesion (Nozawa et al., 2020).
 
 These findings have made the RAS–MEK–ERK axis a therapeutic target. The MEK1/2 inhibitor
 trametinib suppresses the lymphatic phenotype in mouse models of Gorham–Stout disease and
@@ -557,16 +559,17 @@ CAD phosphorylation proposed above remains to be tested directly.
 | 2 | Sigoillot FD ら, *J Biol Chem* 280:25611-20, 2005 | CAD Thr-456 が MAP キナーゼのリン酸化部位 | 10.1074/jbc.M504581200 |
 | 3 | Kotsis DH ら, *Mol Cell Biochem* 301:69-81, 2007 | Thr456 (MAPK) と Ser1406 (PKA) の拮抗 | 10.1007/s11010-006-9398-x |
 | 4 | Huang M, Graves LM, *Cell Mol Life Sci* 60:321-36, 2003 | 総説：増殖因子シグナルによるピリミジン合成制御 | 10.1007/s000180300027 |
-| 5 | Homayun-Sepehr N ら, *JCI Insight* 6:e149831, 2021 | GSD 患者の KRAS p.G12V、リンパ管特異的 KRAS マウス、trametinib が表現型を抑制 | 10.1172/jci.insight.149831 |
-| 6 | McCarter AL, Dellinger MT, *J Vasc Anom* 4:e070, 2023 | **trametinib がヒト初代 LEC で VEGF-C 誘導の ERK1/2 リン酸化を阻害** | 10.1097/jova.0000000000000070 |
-| 7 | Xu Y ら, *Br J Dermatol* 196:35-49, 2026 | 脈管異常の精密医療の総説（MEK 阻害薬を含む） | 10.1093/bjd/ljag409 |
-| 8 | Fernandes LM ら, *Dis Model Mech* 19:dmm052932, 2026 | **KrasG12D は PI3Kα 経由で管の拡張、MAPK 経由で弁の喪失**。下流2経路が別の表現型を出す | 10.1242/dmm.052932 |
-| 9 | Kawada K ら, *Int J Clin Oncol* 22:651-9, 2017 | 総説：KRAS 駆動がんの代謝リプログラミング（核酸合成の亢進を含む） | 10.1007/s10147-017-1156-4 |
-| 10 | Pupo E ら, *Front Oncol* 9:848, 2019 | 総説：KRAS による代謝再配線。ヌクレオチド生合成の律速酵素の亢進 | 10.3389/fonc.2019.00848 |
+| 5 | **Nozawa A, Ozeki M, Niihori T ら, *J Hum Genet* 65:995-1001, 2020** | **GSD 病変の体細胞性 KRAS Q61R の初報。本研究がモデル化した変異そのもの** | 10.1038/s10038-020-0794-y |
+| 6 | Homayun-Sepehr N ら, *JCI Insight* 6:e149831, 2021 | GSD 患者の KRAS p.G12V、リンパ管特異的 KRAS マウス、trametinib が表現型を抑制 | 10.1172/jci.insight.149831 |
+| 7 | McCarter AL, Dellinger MT, *J Vasc Anom* 4:e070, 2023 | **trametinib がヒト初代 LEC で VEGF-C 誘導の ERK1/2 リン酸化を阻害** | 10.1097/jova.0000000000000070 |
+| 8 | Xu Y ら, *Br J Dermatol* 196:35-49, 2026 | 脈管異常の精密医療の総説（MEK 阻害薬を含む） | 10.1093/bjd/ljag409 |
+| 9 | Fernandes LM ら, *Dis Model Mech* 19:dmm052932, 2026 | **KrasG12D は PI3Kα 経由で管の拡張、MAPK 経由で弁の喪失**。下流2経路が別の表現型を出す | 10.1242/dmm.052932 |
+| 10 | Kawada K ら, *Int J Clin Oncol* 22:651-9, 2017 | 総説：KRAS 駆動がんの代謝リプログラミング（核酸合成の亢進を含む） | 10.1007/s10147-017-1156-4 |
+| 11 | Pupo E ら, *Front Oncol* 9:848, 2019 | 総説：KRAS による代謝再配線。ヌクレオチド生合成の律速酵素の亢進 | 10.3389/fonc.2019.00848 |
 
-出典は PubMed。文献5〜10 は Introduction で使います。文献8 は SAH が MEK 非依存である所見の
+出典は PubMed。文献5〜11 は Introduction で使います。文献9 は SAH が MEK 非依存である所見の
 解釈（KRAS の別のエフェクター腕）を支えます。
-とくに **文献6 はヒト初代 LEC で trametinib が ERK を止めることを示しており**、
+とくに **文献7 はヒト初代 LEC で trametinib が ERK を止めることを示しており**、
 本研究の薬剤濃度・細胞種の妥当性を支える外部の裏づけになります。
 
 本文中では、先生ご自身の既報と、投稿中のシングルセル論文（受理後）を

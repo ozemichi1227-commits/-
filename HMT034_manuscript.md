@@ -51,10 +51,12 @@ Somatic activating variants in RAS genes are found in a range of vascular anomal
 heterogeneous group of tumours and malformations of the blood and lymphatic vasculature that
 can cause substantial morbidity and, in their severe forms, life-threatening complications.
 Among the lymphatic anomalies, activating KRAS variants have been identified in
-Gorham–Stout disease and in other complex lymphatic anomalies, and expression of mutant KRAS
+Gorham–Stout disease and in other complex lymphatic anomalies (Nozawa et al.,
+*J Hum Genet* 2020; Homayun-Sepehr et al., *JCI Insight* 2021), and expression of mutant KRAS
 in the lymphatic endothelium of mice reproduces characteristic features of these disorders,
-including ectopic lymphatics in bone and loss of lymphatic valves
-(Homayun-Sepehr et al., *JCI Insight* 2021).
+including ectopic lymphatics in bone and loss of lymphatic valves (Homayun-Sepehr et al.,
+2021). The Q61R variant modelled here was the first somatic KRAS variant identified in a
+Gorham–Stout disease lesion (Nozawa et al., 2020).
 
 These findings have made the RAS–MEK–ERK axis a therapeutic target. The MEK1/2 inhibitor
 trametinib suppresses the lymphatic phenotype in mouse models of Gorham–Stout disease and
@@ -489,15 +491,16 @@ whereas 119 of 664 *P* values cross the 0.05 threshold.
 2. Sigoillot FD, Kotsis DH, Serre V, et al. Nuclear localization and mitogen-activated protein kinase phosphorylation of the multifunctional protein CAD. *J Biol Chem* 2005;280:25611–20. doi:10.1074/jbc.M504581200
 3. Kotsis DH, Masko EM, Sigoillot FD, et al. Protein kinase A phosphorylation of the multifunctional protein CAD antagonizes activation by the MAP kinase cascade. *Mol Cell Biochem* 2007;301:69–81. doi:10.1007/s11010-006-9398-x
 4. Huang M, Graves LM. De novo synthesis of pyrimidine nucleotides; emerging interfaces with signal transduction pathways. *Cell Mol Life Sci* 2003;60:321–36. doi:10.1007/s000180300027
-5. Homayun-Sepehr N, McCarter AL, Helaers R, et al. KRAS-driven model of Gorham-Stout disease effectively treated with trametinib. *JCI Insight* 2021;6:e149831. doi:10.1172/jci.insight.149831
-6. McCarter AL, Dellinger MT. Trametinib inhibits lymphatic vessel invasion of bone in a mouse model of Gorham-Stout disease. *J Vasc Anom* 2023;4:e070. doi:10.1097/jova.0000000000000070
-7. Xu Y, Zhou J, Lan Y, Ji Y. Precision medicine for somatic mutation-driven vascular anomalies. *Br J Dermatol* 2026;196:35–49. doi:10.1093/bjd/ljag409
-8. Fernandes LM, Tresemer J, Vallejo A, et al. RAS-PI3Kα signaling regulates KrasG12D-induced lymphangiogenesis in complex lymphatic anomalies. *Dis Model Mech* 2026;19:dmm052932. doi:10.1242/dmm.052932
-9. Kawada K, Toda K, Sakai Y. Targeting metabolic reprogramming in KRAS-driven cancers. *Int J Clin Oncol* 2017;22:651–9. doi:10.1007/s10147-017-1156-4
-10. Pupo E, Avanzato D, Middonti E, et al. KRAS-driven metabolic rewiring reveals novel actionable targets in cancer. *Front Oncol* 2019;9:848. doi:10.3389/fonc.2019.00848
-11. [先行論文（シングルセル）— 受理後に追加]
+5. Nozawa A, Ozeki M, Niihori T, et al. A somatic activating KRAS variant identified in an affected lesion of a patient with Gorham-Stout disease. *J Hum Genet* 2020;65:995–1001. doi:10.1038/s10038-020-0794-y
+6. Homayun-Sepehr N, McCarter AL, Helaers R, et al. KRAS-driven model of Gorham-Stout disease effectively treated with trametinib. *JCI Insight* 2021;6:e149831. doi:10.1172/jci.insight.149831
+7. McCarter AL, Dellinger MT. Trametinib inhibits lymphatic vessel invasion of bone in a mouse model of Gorham-Stout disease. *J Vasc Anom* 2023;4:e070. doi:10.1097/jova.0000000000000070
+8. Xu Y, Zhou J, Lan Y, Ji Y. Precision medicine for somatic mutation-driven vascular anomalies. *Br J Dermatol* 2026;196:35–49. doi:10.1093/bjd/ljag409
+9. Fernandes LM, Tresemer J, Vallejo A, et al. RAS-PI3Kα signaling regulates KrasG12D-induced lymphangiogenesis in complex lymphatic anomalies. *Dis Model Mech* 2026;19:dmm052932. doi:10.1242/dmm.052932
+10. Kawada K, Toda K, Sakai Y. Targeting metabolic reprogramming in KRAS-driven cancers. *Int J Clin Oncol* 2017;22:651–9. doi:10.1007/s10147-017-1156-4
+11. Pupo E, Avanzato D, Middonti E, et al. KRAS-driven metabolic rewiring reveals novel actionable targets in cancer. *Front Oncol* 2019;9:848. doi:10.3389/fonc.2019.00848
+12. [先行論文（シングルセル）— 受理後に追加]
 
-> 文献1–10 は PubMed で確認済み。書誌の体裁は投稿先の規定に合わせてください。
+> 文献1–11 は PubMed で確認済み。書誌の体裁は投稿先の規定に合わせてください。
 
 ---
 
@@ -534,4 +537,4 @@ whereas 119 of 664 *P* values cross the 0.05 threshold.
 
 残っている未記入箇所は、Methods の **[To be completed]**（DMSO 終濃度、
 選択完了から播種までの日数、HDLEC のロットと継代数）、著者・所属、
-Data availability 以下の各項目、文献11（先行論文）です。
+Data availability 以下の各項目、文献12（先行論文）です。
