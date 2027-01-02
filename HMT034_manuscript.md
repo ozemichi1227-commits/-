@@ -4,7 +4,10 @@
 
 **Authors:** [著者・所属は未確定。先生がお決めください]
 
-**Corresponding author:** [未記入]
+**Corresponding author:** [未記入。なお先生の 2020年の *J Hum Genet* 論文では
+Department of Pediatrics, Graduate School of Medicine, Gifu University,
+1-1 Yanagido, Gifu 501-1194, Japan / michioo@gifu-u.ac.jp と記載されています。
+現在も同じであればそのまま使えます]
 
 ---
 
@@ -534,9 +537,52 @@ whereas 119 of 664 *P* values cross the 0.05 threshold.
 
 ---
 
-## Data availability / Funding / Conflicts of interest / Ethics / Author contributions
+## Data availability
 
-[未記入]
+All metabolite measurements generated in this study are provided in Supplementary Table S1,
+which lists the relative peak area of each of the 492 detected peaks in all 12 samples,
+together with the compound assignment, the number of candidate assignments, and the fold
+change, *P* value and Benjamini–Hochberg adjusted *P* value for both contrasts. Supplementary
+Table S2 provides the leave-one-out sensitivity analysis for every peak. [Raw instrument data
+files are held by the analytical provider and are available from the corresponding author on
+reasonable request. — 確認事項: HMT との契約で生データを第三者に渡せるか]
+
+## Funding
+
+[未記入 — 研究費の名称と課題番号]
+
+## Conflicts of interest
+
+[未記入。該当がなければ: The authors declare no competing interests. なお trametinib は
+ChemScene から購入したもので、企業からの提供ではありません]
+
+## Ethics approval
+
+This study used commercially obtained primary human dermal lymphatic endothelial cells and
+did not involve the collection of material from identifiable human participants or the use of
+animals. [確認事項: 岐阜大学の規程で、市販の初代細胞のみを用いる研究に倫理審査が必要か。
+不要であれば「Institutional ethical approval was therefore not required.」、
+承認を得ているなら承認番号を記載]
+
+## Author contributions
+
+[著者が確定してから記入。CRediT の枠組みでは、本研究の作業は次のように割り当てられます]
+
+| CRediT role | 本研究での該当作業 | 担当 |
+|---|---|---|
+| Conceptualization | 研究の着想、KRAS Q61R をモデル化する判断 | [ ] |
+| Methodology | 細胞モデルの構築、trametinib 処理条件の設定 | [ ] |
+| Investigation | 細胞培養、遺伝子導入、薬剤処理、検体調製 | [ ] |
+| Formal analysis | メタボロームデータの統計解析、セット単位の検定 | [ ] |
+| Data curation | 492ピークの帰属確認、Supplementary Table の作成 | [ ] |
+| Visualization | Figure 1、Supplementary Figures S1・S2 | [ ] |
+| Writing – original draft | 原稿執筆 | [ ] |
+| Writing – review & editing | 原稿の改訂 | [ ] |
+| Supervision | 研究全体の監督 | [ ] |
+| Funding acquisition | 研究費の獲得 | [ ] |
+
+> CE-FTMS 測定そのものは Human Metabolome Technologies（山形県鶴岡市）に委託したもので、
+> 受託測定は通常 authorship には当たりません。Methods に委託先を明記してあります。
 
 ---
 
@@ -565,6 +611,18 @@ whereas 119 of 664 *P* values cross the 0.05 threshold.
 | 追加測定なしの実験計画 | `HMT034_追加実験計画_測定なし版.md` |
 | 実験手順書 | `HMT034_実験手順書.md` |
 
-残っている未記入箇所は、Methods の **[To be completed]**（DMSO 終濃度、
-選択完了から播種までの日数、HDLEC のロットと継代数）、著者・所属、
-Data availability 以下の各項目、文献12（先行論文）です。
+残っている未記入箇所は次のとおりです。下線部は先生にしか決められないものです。
+
+| 箇所 | 必要なもの | 待ち |
+|---|---|---|
+| Authors / Corresponding author | 著者名、所属、連絡先 | **先生** |
+| Methods **[To be completed]** | DMSO 終濃度、選択完了から播種までの日数、HDLEC のロットと継代数 | **野澤先生** |
+| Data availability | 生データを第三者に渡せるか（HMT との契約） | **先生** |
+| Funding | 研究費の名称と課題番号 | **先生** |
+| Conflicts of interest | 該当の有無 | **先生** |
+| Ethics approval | 岐阜大学の規程で審査が必要か、番号 | **先生** |
+| Author contributions | 著者確定後に表を埋める | **先生** |
+| 文献12 | 先行論文（シングルセル）の書誌 | **受理待ち** |
+
+Data availability・Conflicts of interest・Ethics approval・Author contributions は
+下書きを入れてあります。確認事項を ［ ］ で示しました。

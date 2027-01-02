@@ -9,6 +9,11 @@
 
 **著者：** ［著者・所属は未確定。先生がお決めください］
 
+**責任著者：** ［未記入。先生の 2020年の *J Hum Genet* 論文では
+Department of Pediatrics, Graduate School of Medicine, Gifu University,
+1-1 Yanagido, Gifu 501-1194, Japan / michioo@gifu-u.ac.jp と記載されている。
+現在も同じであればそのまま使える］
+
 **連絡責任著者：** ［未記入］
 
 ---
@@ -484,9 +489,49 @@ KRAS の対比が *P* = 0.001 から *P* = 0.123 まで変動することを示�
 
 ---
 
-## Data availability / Funding / Conflicts of interest / Ethics / Author contributions
+## データの公開（Data availability）
 
-［未記入］
+本研究で得た代謝物の測定値はすべて Supplementary Table S1 に収めてある。同表には、検出された
+492ピークそれぞれについて、12検体すべての相対面積値、化合物の帰属、候補の数、ならびに両対比の
+変化率・*P* 値・Benjamini–Hochberg 補正後の *P* 値を記載した。Supplementary Table S2 には、
+全ピークの leave-one-out 感度解析を収めた。［生データのファイルは受託測定機関が保持しており、
+合理的な要請があれば責任著者より提供する。— 確認事項：HMT との契約で生データを第三者に
+渡せるか］
+
+## 研究費（Funding）
+
+［未記入 — 研究費の名称と課題番号］
+
+## 利益相反（Conflicts of interest）
+
+［未記入。該当がなければ「著者は開示すべき利益相反を有しない」。なお trametinib は
+ChemScene から購入したもので、企業からの提供ではない］
+
+## 倫理（Ethics approval）
+
+本研究では市販のヒト皮膚リンパ管内皮細胞のみを用いており、個人を識別しうるヒト由来材料の
+採取も、動物の使用も行っていない。［確認事項：岐阜大学の規程で、市販の初代細胞のみを用いる
+研究に倫理審査が必要か。不要であればその旨を、承認を得ているなら承認番号を記載］
+
+## 著者の貢献（Author contributions）
+
+［著者が確定してから記入。CRediT の枠組みでは、本研究の作業は次のように割り当てられる］
+
+| CRediT role | 本研究での該当作業 | 担当 |
+|---|---|---|
+| Conceptualization | 研究の着想、KRAS Q61R をモデル化する判断 | ［ ］ |
+| Methodology | 細胞モデルの構築、trametinib 処理条件の設定 | ［ ］ |
+| Investigation | 細胞培養、遺伝子導入、薬剤処理、検体調製 | ［ ］ |
+| Formal analysis | メタボロームデータの統計解析、セット単位の検定 | ［ ］ |
+| Data curation | 492ピークの帰属確認、Supplementary Table の作成 | ［ ］ |
+| Visualization | Figure 1、Supplementary Figures S1・S2 | ［ ］ |
+| Writing – original draft | 原稿執筆 | ［ ］ |
+| Writing – review & editing | 原稿の改訂 | ［ ］ |
+| Supervision | 研究全体の監督 | ［ ］ |
+| Funding acquisition | 研究費の獲得 | ［ ］ |
+
+> CE-FTMS 測定そのものは Human Metabolome Technologies（山形県鶴岡市）への委託であり、
+> 受託測定は通常 authorship には当たらない。Methods に委託先を明記してある。
 
 ---
 
