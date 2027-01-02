@@ -87,7 +87,8 @@
    20 nM・48時間。先行論文（シングルセル）原稿の Methods と、野澤先生の回答が一致。
    細胞株の作製法（pLVSIN-EF1α-AcGFP-C1、レンチウイルス、ピューロマイシン選択）と
    対照構築物（AcGFP 単独＝先行論文の "Ctrl"）も確定。
-   **残る未確認は DMSO の終濃度と、選択完了から播種までの日数の2点。**
+   **2027-01-02 の回答で残りも確定：DMSO 0.1%、導入から回収まで16日、継代数 6〜8、ロット 519Z012.2。**
+   残るのは「DMSO 0.1% が 10 cm ディッシュでも同じ比だったか」の確認1点のみ。
 7. **DMSO 群3検体がすべてカチオン再測定日（11/25）に測定されている** → 設計上の交絡として Limitations に明記。
    検証では影響が検出されなかったが（上記2）、交絡自体は隠さず書く。
 
@@ -375,7 +376,8 @@ Set-level results for the trametinib contrast must be read against a general shi
 pathway sets tested, 47 moved in the same (downward) direction, with a median Δ*z* of −0.48,
 and 28 reached *q* < 0.25, whereas no set reached *q* < 0.25 in the KRAS contrast (Fig. S2b).
 At the level of individual peaks the shift was modest — the median log₂ (trametinib/DMSO)
-across all peaks was −0.071 — but it was not uniform across the dataset: peaks assigned to a
+was −0.071 across the 322 peaks quantified in all three replicates of both groups — but it
+was not uniform across the dataset: peaks assigned to a
 metabolic pathway fell further than those that were not (median log₂ −0.244 versus −0.048,
 Mann–Whitney *P* = 0.026), and this difference persisted after median normalisation
 (−0.080 versus +0.106, *P* = 0.039). Central metabolism is therefore reduced beyond any global
@@ -546,7 +548,8 @@ difference of −0.48 in standardised units, and 28 reached *q* < 0.25, whereas 
 at once, and a reduction confined to one pathway cannot be distinguished from this background
 by the present design. Two observations nonetheless argue that the reduction is not merely a
 change in overall signal: at the level of individual peaks the median shift was small
-(log₂ −0.071), and peaks assigned to a metabolic pathway fell further than those that were not
+(log₂ −0.071 across the 322 peaks quantified in all three replicates of both groups), and
+peaks assigned to a metabolic pathway fell further than those that were not
 (median log₂ −0.244 versus −0.048, *P* = 0.026), a difference that persisted after median
 normalisation (*P* = 0.039). Central metabolism is therefore reduced beyond any global change
 in extraction or abundance. We describe the trametinib response as a broad reduction with
@@ -628,17 +631,22 @@ CAD phosphorylation proposed above remains to be tested directly.
 | 3 | Kotsis DH ら, *Mol Cell Biochem* 301:69-81, 2007 | Thr456 (MAPK) と Ser1406 (PKA) の拮抗 | 10.1007/s11010-006-9398-x |
 | 4 | Huang M, Graves LM, *Cell Mol Life Sci* 60:321-36, 2003 | 総説：増殖因子シグナルによるピリミジン合成制御 | 10.1007/s000180300027 |
 | 5 | **Nozawa A, Ozeki M, Niihori T ら, *J Hum Genet* 65:995-1001, 2020** | **GSD 病変の体細胞性 KRAS Q61R の初報。本研究がモデル化した変異そのもの** | 10.1038/s10038-020-0794-y |
-| 6 | Homayun-Sepehr N ら, *JCI Insight* 6:e149831, 2021 | GSD 患者の KRAS p.G12V、リンパ管特異的 KRAS マウス、trametinib が表現型を抑制 | 10.1172/jci.insight.149831 |
-| 7 | McCarter AL, Dellinger MT, *J Vasc Anom* 4:e070, 2023 | **trametinib がヒト初代 LEC で VEGF-C 誘導の ERK1/2 リン酸化を阻害** | 10.1097/jova.0000000000000070 |
-| 8 | Xu Y ら, *Br J Dermatol* 196:35-49, 2026 | 脈管異常の精密医療の総説（MEK 阻害薬を含む） | 10.1093/bjd/ljag409 |
-| 9 | Fernandes LM ら, *Dis Model Mech* 19:dmm052932, 2026 | **KrasG12D は PI3Kα 経由で管の拡張、MAPK 経由で弁の喪失**。下流2経路が別の表現型を出す | 10.1242/dmm.052932 |
-| 10 | Kawada K ら, *Int J Clin Oncol* 22:651-9, 2017 | 総説：KRAS 駆動がんの代謝リプログラミング（核酸合成の亢進を含む） | 10.1007/s10147-017-1156-4 |
-| 11 | Pupo E ら, *Front Oncol* 9:848, 2019 | 総説：KRAS による代謝再配線。ヌクレオチド生合成の律速酵素の亢進 | 10.3389/fonc.2019.00848 |
+| 6 | **Yasue S, Ozeki M, Nozawa A, Endo S, Ohnishi H, *PLoS One* 19:e0289187, 2024** | **同じ HDLEC に NRAS Q61R を導入し同じ HMT の CE-MS で解析した直接の先行研究。遺伝子導入法の引用元。アスパラギン酸低下が一致、TCA は逆向き。回収時細胞数 1.3→0.4×10⁶** | 10.1371/journal.pone.0289187 |
+| 7 | Homayun-Sepehr N ら, *JCI Insight* 6:e149831, 2021 | GSD 患者の KRAS p.G12V、リンパ管特異的 KRAS マウス、trametinib が表現型を抑制 | 10.1172/jci.insight.149831 |
+| 8 | McCarter AL, Dellinger MT, *J Vasc Anom* 4:e070, 2023 | **trametinib がヒト初代 LEC で VEGF-C 誘導の ERK1/2 リン酸化を阻害** | 10.1097/jova.0000000000000070 |
+| 9 | Xu Y ら, *Br J Dermatol* 196:35-49, 2026 | 脈管異常の精密医療の総説（MEK 阻害薬を含む） | 10.1093/bjd/ljag409 |
+| 10 | Fernandes LM ら, *Dis Model Mech* 19:dmm052932, 2026 | **KrasG12D は PI3Kα 経由で管の拡張、MAPK 経由で弁の喪失**。下流2経路が別の表現型を出す | 10.1242/dmm.052932 |
+| 11 | Kawada K ら, *Int J Clin Oncol* 22:651-9, 2017 | 総説：KRAS 駆動がんの代謝リプログラミング（核酸合成の亢進を含む） | 10.1007/s10147-017-1156-4 |
+| 12 | Pupo E ら, *Front Oncol* 9:848, 2019 | 総説：KRAS による代謝再配線。ヌクレオチド生合成の律速酵素の亢進 | 10.3389/fonc.2019.00848 |
 
-出典は PubMed。文献5〜11 は Introduction で使います。文献9 は SAH が MEK 非依存である所見の
+出典は PubMed。文献5〜12 は Introduction で使います。文献10 は SAH が MEK 非依存である所見の
 解釈（KRAS の別のエフェクター腕）を支えます。
-とくに **文献7 はヒト初代 LEC で trametinib が ERK を止めることを示しており**、
+とくに **文献8 はヒト初代 LEC で trametinib が ERK を止めることを示しており**、
 本研究の薬剤濃度・細胞種の妥当性を支える外部の裏づけになります。
+**文献6（安江ら）は本研究の直接の先行研究であり、考察と限界で比較しています。**
+
+> 番号は投稿原稿 `HMT034_manuscript.md` の文献リストと一致させてあります
+> （原稿の文献13 は先行論文（シングルセル）で、受理後に追加）。
 
 本文中では、先生ご自身の既報と、投稿中のシングルセル論文（受理後）を
 Introduction と Methods で引用する想定です。
