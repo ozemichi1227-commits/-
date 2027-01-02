@@ -21,11 +21,12 @@
 | S7P は MEK 依存 | trametinib 0.59x, *P*=0.00035, **FDR q=0.101**（閾値 0.10 のすぐ上）。leave-one-out は全パターンで *P*<0.05（492中3件のみ） | 中 |
 | 糖ヌクレオチドが PC2（KRAS 軸）に沿ってまとまる | UDP-GlcA 4位, UDP-HexNAc 17位, CMP-NeuNAc 18位/492 | 中 |
 | **ピリミジン／ヌクレオチド供給が KRAS で上昇し、MEK 阻害で低下する** | HMDB "Pyrimidine bases"（10化合物）Δz +0.87 (*P*=0.012) / −1.39 (*P*=0.0002, **q=0.007**)。**セット間の多重比較を通過する唯一のセット**。HMT「ピリミジンの代謝」でも同方向。**ただし CAD の直接産物 N-カルバモイルアスパラギン酸は KRAS で 0.456倍・*q*=0.075 と逆向き** | **強**（セット単位で最も頑健。機序は未確定） |
-| 糖ヌクレオチドが KRAS で上昇し MEK 阻害で低下する | 真の糖ヌクレオチド7化合物で Δz +1.12 (*P*=0.0067) / −1.07 (*P*=0.0094)。**ただし定義依存**：HMT 公式区分では *P*=0.045 (q=0.50)、HMDB の5化合物区分では *P*=0.123 で非有意 | **中**（定義依存性を明記する） |
+| 糖ヌクレオチドが KRAS で上昇し MEK 阻害で低下する | 真の糖ヌクレオチド7化合物で Δz +1.12 (*P*=0.0067) / −1.07 (*P*=0.0094)。**ただし定義依存**：HMT 公式区分では *P*=0.045 (q=0.50)、HMDB の5化合物区分では *P*=0.123 で非有意。**さらに下行の比の解析により、対比2の低下は UDP 自体の低下に従うものと分かった** | **弱〜中**（定義依存に加え、MEK 阻害側は UDP の低下で説明がつく） |
+| **UDP のヘキソサミン分岐への振り分けが KRAS で増加する（MEK 非依存）** | UDP-HexNAc/UDP は KRAS で 2.26倍 *P*=0.0043、3反復が対照3反復と完全に非重複（23.9/29.1/30.3 対 14.1/13.3/9.5）。UDP-HexNAc/UDP-Hex も 3.63倍 *P*=0.0098。検体006 を除いても *P*=0.016／0.0086。**比なので細胞数・正規化の影響を構造的に受けない**。ただしトラメチニブでも同じ向きに動く（1.44倍 *P*=0.037）ため MEK 非依存 | **中**（比は正規化非依存だが、主解析の後に検討した事後解析で、6つの比に対する補正なし、n=3） |
 | セット単位の主張は帰属の曖昧さの影響を受けにくい | 糖ヌクレオチドのうち4種は異性体を区別できないが、4種すべて両候補とも糖ヌクレオチド | 中 |
 | 主要所見の帰属は確実 | 492ピーク中432（87.8%）が単一候補。SAM・SAH・S7P・ポリアミン・クレアチン・TCA・Cystathionine はすべて単一候補 | 強 |
 | 効果量は解析上の選択に頑健 | 4通りの正規化で SAH 0.39→0.36、S7P 2.44→2.30、N1,N8-diAcSpd 7.85→7.46 とほぼ不変 | 強 |
-| Creatine / Phosphocreatine が KRAS で上昇し MEK 阻害で戻らない | ともに 3.60x、正規化非依存。セット perm *P* = 0.013（対比1）/ 0.855（対比2） | 中 |
+| Creatine / Phosphocreatine が KRAS で上昇し MEK 阻害で戻らない | ともに 3.60x、正規化非依存。セット perm *P* = 0.013（対比1）/ 0.855（対比2）。**ただし報告書 4-3 は Phosphocreatine を「標準物質の直線性や添加回収率等の性能が乏しい」ため参考値としている（定量値の話で、本解析が用いた相対面積値には直接かからないが、化合物の安定性・回収率への注意は残る）** | 中 |
 | Cystathionine が KRAS で低下 | 0.56x、正規化非依存。SAH 低下と転硫経路上で向きが一致 | 中 |
 
 ### B. 書けない（データが支えない）
@@ -138,7 +139,7 @@ it does to endothelial metabolism is of more than mechanistic interest.
 
 Here we profiled the metabolome of human dermal lymphatic endothelial cells expressing
 KRAS Q61R, and of the same cells treated with trametinib, using capillary electrophoresis
-time-of-flight mass spectrometry. The study is exploratory, with three biological replicates
+Fourier-transform mass spectrometry. The study is exploratory, with three biological replicates
 per group, and we report effect sizes and the concordance of metabolite sets between the two
 contrasts rather than relying on any single significance threshold. The same cell model has
 been characterised transcriptionally at single-cell resolution, where KRAS Q61R was associated
@@ -198,20 +199,24 @@ The KRAS/GFP comparison and the trametinib/DMSO comparison were performed as two
 independent experiments; all statistical contrasts were therefore restricted to
 within-experiment comparisons.
 
-Capillary electrophoresis Fourier-transform mass spectrometry (CE-FTMS) was performed
-by Human Metabolome Technologies (Tsuruoka, Japan) in both cation and anion modes
-(Agilent CE system coupled to a Q Exactive Plus; fused-silica capillary, 50 µm i.d. × 80 cm;
-CE voltage 30 kV; scan range *m/z* 60–900 for cation and 70–1,050 for anion mode).
-After removal of culture medium and two washes, cells (1 × 10⁶ per sample) were extracted
-in methanol containing 1 µM internal standards, centrifuged (2,300 × g, 4 °C, 5 min) and
-ultrafiltered (9,100 × g, 4 °C); the filtrate was lyophilised and reconstituted in water.
-Peaks with a signal-to-noise ratio ≥ 3 were extracted with MasterHands and annotated against
-the HMT metabolite library within ± 0.5 min of migration time and ± 5 ppm of *m/z*.
-Relative areas were obtained by dividing each peak area by the area of the corresponding
-internal standard; no further normalisation to cell number was applied. A total of 492 peaks
-(251 cation, 241 anion) were annotated, and 96 metabolites were quantified against
-single-point calibration. All analyses in this study were performed on the unrounded peak
-areas and internal standard areas provided by HMT.
+Capillary electrophoresis Fourier-transform mass spectrometry (CE-FTMS) was performed by Human
+Metabolome Technologies (Tsuruoka, Japan) in both cation and anion modes (Agilent CE system
+coupled to a Q Exactive Plus; fused-silica capillary, 50 µm i.d. × 80 cm; CE voltage +30 kV;
+pressure injection at 50 mbar for 10 s in cation and 25 s in anion mode; MS capillary voltage
+4,000 V in cation and 3,500 V in anion mode; scan range *m/z* 60–900 for cation and 70–1,050
+for anion mode). After removal of culture medium and two washes, cells (1 × 10⁶ per sample)
+were extracted in methanol containing 1 µM internal standards, centrifuged (2,300 × g, 4 °C, 5
+min) and ultrafiltered (9,100 × g, 4 °C); the filtrate was lyophilised and reconstituted in
+water. Peaks with a signal-to-noise ratio ≥ 3 were extracted with MasterHands and annotated
+against the HMT metabolite library within ± 0.5 min of migration time and ± 5 ppm of *m/z*.
+Relative areas were obtained with the provider's formula, which divides each peak area by the
+area of the corresponding internal standard and by the sample amount. The sample amount was
+entered as the nominal 1 × 10⁶ cells for every one of the 12 samples and the dilution factor as
+1 in both modes, so this divisor is the same constant throughout and the relative areas carry
+no per-sample cell number; no normalisation to a count made at harvest was applied. A total of
+492 peaks (251 cation, 241 anion) were annotated, and 96 metabolites were quantified against a
+single-point calibration at 10 µM with internal standards at 20 µM. All analyses in this study
+were performed on the unrounded peak areas and internal standard areas provided by HMT.
 
 All 12 samples were analysed in anion mode in a single run on 26 November 2026, in an order
 interleaved across groups. In cation mode, seven samples (001–004, 006–008) were analysed on
@@ -242,7 +247,8 @@ three replicates in both groups being compared (379 and 364 peaks for the two co
 *P* values were corrected for multiple testing across all tested peaks within each contrast
 using the Benjamini–Hochberg procedure; *q* < 0.10 was considered significant and
 *q* < 0.25 is reported as suggestive. Principal component analysis and hierarchical
-clustering (peak-wise standardisation to μ = 0, σ = 1) were performed by HMT. Principal
+clustering were performed by HMT, which substituted zero for values below the detection limit
+and standardised peak-wise to μ = 0, σ = 1. Principal
 component analysis was additionally recomputed separately for anion- and cation-mode peaks
 to test whether the leading component reflected the analytical batch.
 Concordance of direction between the two contrasts was assessed by an exact binomial test
@@ -258,10 +264,19 @@ same size from all 315 standardised peaks (competitive permutation), and the two
 Sets were taken from two classifications supplied with the measurement data and were not
 curated by us: the provider's metabolic pathway clusters (62 sets with at least four detected
 members) and the HMDB major property categories (30 sets with at least four detected members).
-*P* values were corrected across all sets within each classification using the
+The provider states that its pathway maps are its own compilation from public databases and
+that the reactions drawn on them are a selected subset, so these sets are used here as a
+grouping fixed in advance of the analysis rather than as an authoritative definition of the
+pathways. *P* values were corrected across all sets within each classification using the
 Benjamini–Hochberg procedure. Because set membership is itself a modelling choice, the
 nucleotide-sugar set was additionally tested under four alternative definitions
 (Supplementary Figure S2c).
+
+A ratio between two peaks measured in the same sample is unaffected by any per-sample scaling
+factor, cell number included, because the factor cancels between numerator and denominator.
+Six ratios among the uridine-diphosphate branches were therefore compared between groups by
+Welch's *t*-test. These ratios were examined after the analyses above and are reported without
+correction for the number of ratios that could have been formed.
 
 Because relative areas are not normalised to cell number, all peak-level and set-level
 analyses were repeated after median, probabilistic-quotient and total-signal normalisation;
@@ -276,12 +291,12 @@ Analyses were performed in Python 3.13 (SciPy 1.18, NumPy, matplotlib).
 ### Exploratory metabolomic profiling of KRAS Q61R-expressing HDLEC
 
 To ask whether KRAS expression reshapes the metabolism of lymphatic endothelial cells, we
-profiled 12 HDLEC samples expressing KRAS Q61R or GFP by CE-FTMS, yielding 492 annotated peaks. Principal component
-analysis separated the two independent experiments along PC1 (34.2% of variance), whereas
-PC2 (18.4%) tracked KRAS status: the KRAS effect (KRAS minus GFP) and the MEK-inhibition
-effect (trametinib minus DMSO) were +19.9 and −8.9 along PC2, with a difference of only
-−0.6 between experiments (Fig. 1a). All subsequent comparisons were therefore made within
-each experiment.
+profiled 12 HDLEC samples expressing KRAS Q61R or GFP by CE-FTMS, yielding 492 annotated peaks.
+Principal component analysis separated the two independent experiments along PC1 (34.2% of
+variance), whereas PC2 (18.4%) tracked KRAS status: the KRAS effect (KRAS minus GFP) and the
+MEK-inhibition effect (trametinib minus DMSO) were +19.9 and −8.9 along PC2, with a difference
+of only −0.6 between experiments (Fig. 1a). All subsequent comparisons were therefore made
+within each experiment.
 
 ### KRAS lowers S-adenosylhomocysteine independently of MEK
 
@@ -369,6 +384,19 @@ not establish increased hexosamine biosynthetic flux. By the same test, the pent
 set did not differ between KRAS-expressing and control cells (*P* = 0.25), whereas the
 TCA-cycle set was lower in both contrasts (*P* = 0.026 and 0.0035) and so does not follow the
 KRAS–MEK pattern.
+
+Because a ratio between two peaks measured in the same sample is unaffected by any per-sample
+scaling factor, cell number included, we used such ratios to ask how UDP is partitioned between
+its branches. The ratio of UDP-HexNAc to UDP was 2.26-fold higher in KRAS-expressing cells than
+in controls (*P* = 0.0043), the three KRAS replicates (23.9, 29.1, 30.3) lying entirely above
+the three controls (14.1, 13.3, 9.5), and the ratio of UDP-HexNAc to UDP-hexose was 3.63-fold
+higher (*P* = 0.0098); both remained significant when the uniformly elevated control replicate
+was excluded (*P* = 0.016 and 0.0086). MEK inhibition moved these two ratios in the same
+direction rather than the opposite one (1.44-fold, *P* = 0.037, and 1.47-fold, *P* = 0.0059),
+because UDP itself fell with trametinib (0.50-fold, *P* = 0.037) while UDP-HexNAc did not
+(0.72-fold, *P* = 0.17). The reduction of nucleotide sugars after MEK inhibition therefore
+follows the fall in UDP, whereas the shift of UDP towards the N-acetylhexosamine branch is
+specific to KRAS and is not reversed by MEK inhibition.
 
 ### MEK inhibition lowers central metabolism broadly
 
@@ -541,6 +569,18 @@ HMDB as nucleotide sugars give *P* = 0.123 in the KRAS contrast. An elevated hex
 pathway is an attractive hypothesis in RAS-driven endothelium, but pool sizes do not establish
 flux, and we regard this as a direction worth testing rather than a result established here.
 
+Two further considerations bear on how this set should be read. First, the ratios within the
+uridine-diphosphate branches separate what the raw levels conflate. The partitioning of UDP
+towards N-acetylhexosamine rises with KRAS and is not reversed by MEK inhibition, whereas the
+reduction of nucleotide sugars by trametinib follows the fall in UDP itself. On this reading
+the nucleotide sugars do not belong to the same KRAS-up, MEK-down axis as the pyrimidines, and
+the hexosamine shift groups instead with S-adenosylhomocysteine as a KRAS-specific,
+MEK-independent change. Second, these ratios are the only measurements in this study that are
+structurally immune to the cell-number problem, since a factor common to both peaks cancels.
+Against that, they were examined after the main analysis, they carry no correction for the
+number of ratios that could have been formed, and three replicates make any single ratio
+fragile.
+
 The trametinib contrast requires a general caveat that applies to all of its findings. Of the
 62 pathway sets defined by the analytical provider, 47 moved downward, with a median
 difference of −0.48 in standardised units, and 28 reached *q* < 0.25, whereas no set reached
@@ -581,7 +621,8 @@ groups, and +0.007 across the 379 peaks quantified in at least two, with 192 pea
 about −1.7. A global difference of that magnitude therefore did not occur. A modest one
 cannot be excluded, and the reductions reported here — S-adenosylhomocysteine at 0.39-fold
 among them — remain more vulnerable to any residual difference than the increases, against
-which it would work. Absolute
+which it would work. The ratios between two peaks of the same sample are not subject to this
+at all, because a factor common to numerator and denominator cancels. Absolute
 concentrations were also supplied, but their denominator is the nominal number of cells
 seeded rather than a count made at harvest: for each of the 91 compounds that could be
 checked, the ratio of the reported concentration to the relative area was constant across all
@@ -755,6 +796,24 @@ TCA は両対比とも低下。いずれも現時点では現象の記載にと�
   の測定データ xlsx（表2・表3・図1 主成分得点・図1 因子負荷量・図2 HeatMap）と報告書 PDF、
   および HMT 追加提供ファイル `GIFUU-HMT-034_追加情報.xlsx`（測定順序・生ピーク面積値・内部標準値）。
 - 検定・FDR・感度分析・図は本解析が実施（Python 3.13 / SciPy 1.18）。
+- **2027-01-02 改訂**：報告書 PDF を全文通読し、Methods を報告書の記載に合わせた。変更点は以下。
+  - **相対面積値の式**：報告書 4-1 の式は「ピーク面積 ÷（内部標準面積 × 試料量）」で、
+    試料量を含む。ただし報告書 表1 では全12検体の試料量が公称 1 × 10⁶ cells、希釈倍率も
+    両モードとも 1 で入力されているため、除数は全検体で同一の定数であり、数値としては
+    「面積 ÷ 内部標準」と一致する。**以前の「内部標準のみで除している」という記載は
+    数値としては正しいが、報告書の式の書き方とは食い違っていたので、正確な表現に改めた。**
+  - 測定条件に試料導入（50 mbar、カチオン10秒／アニオン25秒）と MS キャピラリー電圧
+    （4,000 V／3,500 V）を追加。定量は 10 µM 1点検量（内部標準 20 µM）と明記。
+  - PCA・HCA の前処理で **N.D. がゼロで代用されている**ことを追加（報告書 5-4）。
+    検出限界以下を欠測ではなくゼロとして主成分分析に入れている点は、PC の解釈に関わる。
+  - 経路分類が **HMT 独自の編集物**であり、描かれた反応は一部を任意に表示したものである旨の
+    但し書きを Methods に追加（報告書 4-5 の記載による）。
+  - Phosphocreatine ほか21化合物が参考値扱いである旨を §0 に注記。
+  - **PC2 の寄与率について**：報告書の図1 の軸ラベルは「18.5%」だが、測定データ xlsx の
+    「図1 主成分得点」シートの寄与率は **18.4362%** であり、本ドラフト・原稿の「18.4%」が
+    元データに忠実である。報告書の図のほうが丸め方を誤っている。査読者が報告書と
+    突き合わせた場合に備え、ここに記録しておく。
+- **2027-01-02 追加解析**：UDP 分岐の比（6通り）を検討し、§0 と Results・Discussion に追加した。
 - **2026-12-28 改訂**：全数値を追加ファイルのフル桁データで再計算した。主な変更は以下。
   - UDP-HexNAc 対比1 の *P* は 0.053（丸め値由来、誤り）→ **0.060**。HMT 報告書の値と一致し、不一致は解消。
   - 方向一致性は 13/15・*P*=2×10⁻⁴（*P* 値は誤り）→ **14/16・*P*=0.0042**。
@@ -779,6 +838,9 @@ TCA は両対比とも低下。いずれも現時点では現象の記載にと�
   - 表3「定量結果」(pmol/10⁶ cells) を検証（メモ §15）。91化合物すべてで相対面積値との比が
     12検体を通じて一定（CV 0.000%）＝分母は播種時の公称値。HMT 自身の Ratio・p 値とも一致。
   - 先行論文（シングルセル）原稿から Methods を補完。Introduction と Discussion を執筆。
-- **[要補記]** と書いた箇所は、報告書・追加ファイルのいずれにも記載がなく、実験記録からしか
-  埋められない項目。埋まるまで投稿原稿に数値を入れないこと。とくに**回収時細胞数の実測値**は
-  検体006 の解釈に直結する。
+- かつて **[要補記]** と書いていた項目（KRAS 変異体の種別、trametinib の濃度・曝露時間、
+  HDLEC のロット・継代数、回収日、検体と条件の対応表）は、2027-01-02 までに野澤先生のご回答と
+  報告書 表1 ですべて埋まり、本ドラフトにも投稿原稿にも [要補記] は残っていない。
+- **ただし回収時細胞数の実測値だけは埋まらない。**野澤先生のご回答により「記録されていない」
+  ことが確定した。検体006 の解釈に直結する項目なので、Limitations に明記したうえで、
+  比（UDP-HexNAc/UDP など、細胞数の影響を構造的に受けない量）で補強する方針とした。
