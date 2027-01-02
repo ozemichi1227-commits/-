@@ -314,7 +314,8 @@ Set-level results for the trametinib contrast must be read against a general shi
 pathway sets tested, 47 moved in the same (downward) direction, with a median Δ*z* of −0.48,
 and 28 reached *q* < 0.25, whereas no set reached *q* < 0.25 in the KRAS contrast (Fig. S2b).
 At the level of individual peaks the shift was modest — the median log₂ (trametinib/DMSO)
-across all peaks was −0.071 — but it was not uniform across the dataset: peaks assigned to a
+was −0.071 across the 322 peaks quantified in all three replicates of both groups — but it
+was not uniform across the dataset: peaks assigned to a
 metabolic pathway fell further than those that were not (median log₂ −0.244 versus −0.048,
 Mann–Whitney *P* = 0.026), and this difference persisted after median normalisation
 (−0.080 versus +0.106, *P* = 0.039). Central metabolism is therefore reduced beyond any global
@@ -416,7 +417,8 @@ difference of −0.48 in standardised units, and 28 reached *q* < 0.25, whereas 
 at once, and a reduction confined to one pathway cannot be distinguished from this background
 by the present design. Two observations nonetheless argue that the reduction is not merely a
 change in overall signal: at the level of individual peaks the median shift was small
-(log₂ −0.071), and peaks assigned to a metabolic pathway fell further than those that were not
+(log₂ −0.071 across the 322 peaks quantified in all three replicates of both groups), and
+peaks assigned to a metabolic pathway fell further than those that were not
 (median log₂ −0.244 versus −0.048, *P* = 0.026), a difference that persisted after median
 normalisation (*P* = 0.039). Central metabolism is therefore reduced beyond any global change
 in extraction or abundance. We describe the trametinib response as a broad reduction with
