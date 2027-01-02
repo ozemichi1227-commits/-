@@ -97,24 +97,35 @@ MEK 阻害の代謝への影響も同様に分かっていない。トラメチ�
 
 ### メタボローム解析
 
-KRAS Q61R または AcGFP 単独を発現するヒト皮膚リンパ管内皮細胞（HDLEC；PromoCell、
-ハイデルベルク、ドイツ）は、同じモデルを用いたシングルセル転写解析の報告と同じ方法で
-作製した［先行論文 — 受理後に引用］。要約すると、Q61R 変異 KRAS（NM_004985.5）をコードする
+新生児包皮由来のヒト皮膚リンパ管内皮細胞（HDLEC；PromoCell、ハイデルベルク、ドイツ；
+ロット 519Z012.2）を、10% 非働化ウシ胎児血清、ペニシリン（100 U/mL）、ストレプトマイシン
+（100 µg/mL）を添加した EBM-2（Lonza、バーゼル、スイス）で 37℃・5% CO₂ 下に培養し、
+継代数 6〜8 のものを用いた。KRAS Q61R または AcGFP 単独を発現する細胞は、同じ細胞種で
+NRAS Q61R について記載された方法（Yasue ら、*PLoS One* 2024）により、また本モデルを用いた
+シングルセル転写解析と同じ方法により、レンチウイルスで作製した［先行論文 — 受理後に引用］。
+要約すると、Q61R 変異 KRAS（NM_004985.5）をコードする
 cDNA を化学合成し、pLVSIN-EF1α-AcGFP-C1（タカラバイオ、大津）にクローニングして、
-N 末端に AcGFP を付加した KRAS Q61R を得た。対照には AcGFP 単独を発現する空ベクターを用いた。
-細胞にレンチウイルスを導入し、ピューロマイシンで選択して安定発現集団を得た。
+N 末端に AcGFP を付加した KRAS Q61R を得た。対照には AcGFP 単独を発現する空ベクターを用い、
+これはシングルセル研究の対照集団と同一の構築物である。組換えレンチウイルスは Lenti-X 293T
+細胞で作製し、ポリブレン存在下で HDLEC に感染させ、72時間ごとの培地交換を伴う
+ピューロマイシン選択により安定発現集団を得た。
 
 解析したのは4群である（各群 n = 3）：KRAS Q61R 発現細胞、AcGFP 発現対照細胞、および
-KRAS Q61R 発現細胞をトラメチニブまたは DMSO 溶媒で処理したもの。細胞は 10 cm ディッシュに
+KRAS Q61R 発現細胞をトラメチニブまたは DMSO 溶媒で処理したもの。安定発現集団の作製に
+2週間を要し、これに薬剤処理の48時間が加わるため、すべての細胞は遺伝子導入から16日後に
+回収された。細胞は 10 cm ディッシュに
 1 × 10⁶ 個を播種し、該当する群ではトラメチニブ（20 nM；ChemScene、モンマスジャンクション、
-ニュージャージー州、米国）または DMSO 溶媒で48時間処理した。ディッシュの全量を回収して
+ニュージャージー州、米国）または同量の DMSO で48時間処理した。DMSO はトラメチニブ群・
+溶媒群とも 0.1%（v/v）であった。ディッシュの全量を回収して
 代謝物の抽出に供した。変異体の発現と経路の活性化はリン酸化 ERK1/2 のイムノブロットで
 確認されており、20 nM のトラメチニブによる ERK リン酸化の消失も同様に、本モデルの
 シングルセル研究において確認されている［先行論文 — 受理後に引用］。
 
-> **［要補記］** DMSO の終濃度、ピューロマイシン選択の完了から播種までの日数、HDLEC のロットと
-> 継代数。なお、シングルセル研究のトラメチニブ実験は 6-well プレートに 1 × 10⁶ cells/well で
+> なお、シングルセル研究のトラメチニブ実験は 6-well プレートに 1 × 10⁶ cells/well で
 > 行われており、本実験の単位面積あたり約6倍の密度である。
+>
+> **［確認］** DMSO 0.1% は「培地 3 mL に 3 µL」の比から算出した。10 cm ディッシュでも
+> 同じ比であったかの確認を要する。
 
 > **［重要］** 回収時の細胞数は記録されていない。1 × 10⁶ は播種数である。この点は
 > 限界（Limitations）に記載した。
@@ -330,6 +341,23 @@ KRAS で上昇しトラメチニブで消失するリン酸化であれば、活
 阻害を外因性ウリジンで救済できるかを見れば、KRAS の表現型がそもそも de novo ピリミジン合成に
 依存しているかを検証できる。
 
+同じ細胞種でのメタボローム解析の比較対象が存在する。安江らは、同じ供給元の HDLEC に
+NRAS Q61R を発現させ、同じ CE-MS プラットフォームで同じ受託機関を通じてメタボロームを
+解析している（*PLoS One* 2024）。そのうち二点が本研究に直接かかわる。
+第一に、アスパラギン酸は NRAS Q61R 細胞で野生型より有意に低かった（*P* = 0.008）。
+これは本研究で KRAS Q61R により観察された低下（0.71倍、*P* = 0.023）と同じ向きである。
+すなわち、異なる遺伝子にある二つの機能獲得型 RAS 変異が、いずれもこの細胞種で
+アスパラギン酸を低下させている。
+第二に、逆の向きとして、クエン酸回路前半の中間体であるクエン酸、シス-アコニット酸、
+イソクエン酸、2-オキソグルタル酸は、NRAS Q61R 細胞で上昇していた（*P* = 0.006〜0.016）。
+一方、本研究の KRAS の対比では TCA セットは低下していた（Δ*z* = −0.96、*P* = 0.026）。
+両研究は RAS 遺伝子が異なり、対照も異なり（あちらは野生型 NRAS を導入した細胞、
+本研究は AcGFP 単独）、正規化も異なる。安江らは回収時に細胞数を数えて細胞あたりで
+表示しているのに対し、本研究の相対面積値は細胞数を含まない。
+また、その細胞数の計測は、この細胞種で RAS Q61R 変異が細胞数を大きく減らしうることを
+示している。コンフルエントな 10 cm ディッシュあたり、野生型は 1.3 × 10⁶ 個であったのに対し、
+NRAS Q61R は 0.4 × 10⁶ 個であった。
+
 SAH の低下は、他のどの所見とも異なる挙動を示す。これは KRAS の対比で最も有意な変化であり
 （0.39倍、*q* = 0.050）、いずれか1つの反復を除いても有意性が保たれた7ピークのうちの1つで、
 かつトラメチニブでは回復しなかった。SAM は KRAS では変化せず、それ自体はトラメチニブで
@@ -371,7 +399,16 @@ GFP ＋ トラメチニブ群が欠けているため、ここで報告した ME
 測定されており、その KRAS 依存性は評価できない。
 
 相対面積値は内部標準で正規化されているが細胞数では正規化されていないため、回収した細胞数の
-差はすべての代謝物に比例して伝播する。絶対濃度も提供されたが、その分母は回収時に数えた値では
+差はすべての代謝物に比例して伝播する。この細胞種では、NRAS Q61R がコンフルエントな
+10 cm ディッシュあたりの細胞数を 1.3 × 10⁶ から 0.4 × 10⁶ に減らすと報告されており
+（Yasue ら、*PLoS One* 2024）、これは実質的な危険である。ただし、その差がどれほど
+大きかったかは、データ自体から上限を与えられる。細胞数の一様な差はすべてのピークを
+同じ係数で動かすが、log₂（KRAS/GFP）の中央値は、両群とも3検体すべてで定量できた
+342ピークで +0.030、少なくとも2検体で定量できた379ピークで +0.007 であり、
+192ピークが上昇、187ピークが低下していた。KRAS 群の細胞数が3分の1であったなら、
+この中央値は −1.7 付近に動いていたはずである。したがって、その規模の全体的な差は
+生じていない。わずかな差は否定できず、本研究で報告した低下——0.39倍の SAH を含む——は、
+残存する差に対して上昇よりも脆弱である。上昇に対しては、その差は逆向きに働くからである。絶対濃度も提供されたが、その分母は回収時に数えた値では
 なく播種した細胞の公称値である。照合できた91化合物のすべてについて、報告された濃度と相対面積値の
 比は全12検体で一定であり、したがってこの換算は検体ごとの細胞数を含まず、同一の変化率と *P* 値を
 与える。1つの対照反復では全ピークが一様に上昇していた（アニオンモードで log₂ の中央値 +0.45、
@@ -415,8 +452,8 @@ SAM の低下は2日目の内部だけでも再現された。それでも本研
 （**b**）両対比で定量できた351ピークについての、KRAS の効果（log₂ KRAS/GFP）と MEK 阻害の
 効果（log₂ トラメチニブ/DMSO）の関係。赤は両対比で *P* < 0.05 に達し、かつ KRAS で上昇した
 ピーク（方向が一致した16ピークのうち14ピークがトラメチニブで低下、正確二項検定 *P* = 0.0042）。
-緑の破線は全ピークにわたる log₂（トラメチニブ/DMSO）の中央値（−0.071）で、変化を全体的な
-ずれに照らして読めるように示した。
+緑の破線は、両群とも3検体すべてで定量できた322ピークにわたる log₂（トラメチニブ/DMSO）の
+中央値（−0.071）で、変化を全体的なずれに照らして読めるように示した。
 （**c**）ピリミジンヌクレオチド。左側（点線の仕切りより左）には、ヌクレオチドプールより上流の
 2つの代謝物を並べた。すなわち、CAD のアスパラギン酸トランスカルバモイラーゼ活性の基質である
 アスパラギン酸と、CAD が触媒する最初の2反応の産物である N-カルバモイル-L-アスパラギン酸である。
@@ -477,15 +514,16 @@ KRAS の対比が *P* = 0.001 から *P* = 0.123 まで変動することを示�
 3. Kotsis DH, Masko EM, Sigoillot FD, et al. Protein kinase A phosphorylation of the multifunctional protein CAD antagonizes activation by the MAP kinase cascade. *Mol Cell Biochem* 2007;301:69–81. doi:10.1007/s11010-006-9398-x
 4. Huang M, Graves LM. De novo synthesis of pyrimidine nucleotides; emerging interfaces with signal transduction pathways. *Cell Mol Life Sci* 2003;60:321–36. doi:10.1007/s000180300027
 5. Nozawa A, Ozeki M, Niihori T, et al. A somatic activating KRAS variant identified in an affected lesion of a patient with Gorham-Stout disease. *J Hum Genet* 2020;65:995–1001. doi:10.1038/s10038-020-0794-y
-6. Homayun-Sepehr N, McCarter AL, Helaers R, et al. KRAS-driven model of Gorham-Stout disease effectively treated with trametinib. *JCI Insight* 2021;6:e149831. doi:10.1172/jci.insight.149831
-7. McCarter AL, Dellinger MT. Trametinib inhibits lymphatic vessel invasion of bone in a mouse model of Gorham-Stout disease. *J Vasc Anom* 2023;4:e070. doi:10.1097/jova.0000000000000070
-8. Xu Y, Zhou J, Lan Y, Ji Y. Precision medicine for somatic mutation-driven vascular anomalies. *Br J Dermatol* 2026;196:35–49. doi:10.1093/bjd/ljag409
-9. Fernandes LM, Tresemer J, Vallejo A, et al. RAS-PI3Kα signaling regulates KrasG12D-induced lymphangiogenesis in complex lymphatic anomalies. *Dis Model Mech* 2026;19:dmm052932. doi:10.1242/dmm.052932
-10. Kawada K, Toda K, Sakai Y. Targeting metabolic reprogramming in KRAS-driven cancers. *Int J Clin Oncol* 2017;22:651–9. doi:10.1007/s10147-017-1156-4
-11. Pupo E, Avanzato D, Middonti E, et al. KRAS-driven metabolic rewiring reveals novel actionable targets in cancer. *Front Oncol* 2019;9:848. doi:10.3389/fonc.2019.00848
-12. ［先行論文（シングルセル）— 受理後に追加］
+6. Yasue S, Ozeki M, Nozawa A, Endo S, Ohnishi H. Changes in cell morphology and function induced by the NRAS Q61R mutation in lymphatic endothelial cells. *PLoS One* 2024;19:e0289187. doi:10.1371/journal.pone.0289187
+7. Homayun-Sepehr N, McCarter AL, Helaers R, et al. KRAS-driven model of Gorham-Stout disease effectively treated with trametinib. *JCI Insight* 2021;6:e149831. doi:10.1172/jci.insight.149831
+8. McCarter AL, Dellinger MT. Trametinib inhibits lymphatic vessel invasion of bone in a mouse model of Gorham-Stout disease. *J Vasc Anom* 2023;4:e070. doi:10.1097/jova.0000000000000070
+9. Xu Y, Zhou J, Lan Y, Ji Y. Precision medicine for somatic mutation-driven vascular anomalies. *Br J Dermatol* 2026;196:35–49. doi:10.1093/bjd/ljag409
+10. Fernandes LM, Tresemer J, Vallejo A, et al. RAS-PI3Kα signaling regulates KrasG12D-induced lymphangiogenesis in complex lymphatic anomalies. *Dis Model Mech* 2026;19:dmm052932. doi:10.1242/dmm.052932
+11. Kawada K, Toda K, Sakai Y. Targeting metabolic reprogramming in KRAS-driven cancers. *Int J Clin Oncol* 2017;22:651–9. doi:10.1007/s10147-017-1156-4
+12. Pupo E, Avanzato D, Middonti E, et al. KRAS-driven metabolic rewiring reveals novel actionable targets in cancer. *Front Oncol* 2019;9:848. doi:10.3389/fonc.2019.00848
+13. ［先行論文（シングルセル）— 受理後に追加］
 
-> 文献1–11 は PubMed で確認済み。書誌の体裁は投稿先の規定に合わせてください。
+> 文献1–12 は PubMed で確認済み。書誌の体裁は投稿先の規定に合わせてください。
 
 ---
 

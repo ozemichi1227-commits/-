@@ -42,7 +42,7 @@ ax.scatter(xs[~hi],ys[~hi],s=7,c='#cfcfcf',lw=0)
 ax.scatter(xs[hi],ys[hi],s=16,c=RD,ec='w',lw=.3,zorder=3)
 ax.axhline(0,c='#bbb',lw=.7); ax.axvline(0,c='#bbb',lw=.7)
 ax.axhline(MED2,c=GR,lw=1.0,ls='--')
-ax.text(ax.get_xlim()[0]+0.1, MED2-0.28, 'median shift of all peaks', fontsize=5.6, c=GR)
+ax.text(ax.get_xlim()[0]+0.1, MED2-0.28, 'median shift (322 peaks)', fontsize=5.6, c=GR)
 nb=int(np.sum((np.abs(xs)>0)&hi)); 
 both=[(d1,d2) for d1,d2 in zip(xs,ys)]
 sig=[(a,b) for a,b,h in zip(xs,ys,hi) if h]
