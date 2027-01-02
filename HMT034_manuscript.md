@@ -656,7 +656,7 @@ animals. [確認事項: 岐阜大学の規程で、市販の初代細胞のみ�
 | 箇所 | 必要なもの | 待ち |
 |---|---|---|
 | Authors / Corresponding author | 著者名、所属、連絡先 | **先生** |
-| Methods **[To be completed]** | DMSO 終濃度、選択完了から播種までの日数、HDLEC のロットと継代数 | **野澤先生** |
+| Methods DMSO 濃度 | 0.1% と記載済み。10 cm ディッシュでも同じ比だったかの確認のみ | **野澤先生** |
 | Data availability | 生データを第三者に渡せるか（HMT との契約） | **先生** |
 | Funding | 研究費の名称と課題番号 | **先生** |
 | Conflicts of interest | 該当の有無 | **先生** |
